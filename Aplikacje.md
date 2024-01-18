@@ -7,10 +7,13 @@ WYKOPOWE APLIKACJE
    
 # Skrypty JavaScript:
 
-### Wykop XS
+## Wykop XS
+Dziesiątki przyadtnych funkcji usprawniających Wykop:
+
 https://greasyfork.org/en/scripts/458860-wykop-xs
 
-
+---
+   
 ### Krawężnik v 2.0
 https://greasyfork.org/en/scripts/484992-kraw%C4%99%C5%BCnik-v2-0
 
@@ -47,7 +50,7 @@ Wpis na mirko: https://wykop.pl/wpis/74639339/konwerter-linkow-youtube
 ---   
    
 
-## MirkoAnonim
+### MirkoAnonim
   
 https://mirko.pro/mirko-anonim
 
