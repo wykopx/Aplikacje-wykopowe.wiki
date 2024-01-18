@@ -28,31 +28,30 @@ https://greasyfork.org/en/scripts/460794-wykop-profile-link
 
 ---
    
-### Maszyna losujaca wpisy i znaleziska
-Otwórz losowy wpis lub losowe znalezisko:   
-https://losujwpis.ct8.pl/
+### Maszyna losujaca wpisy i znaleziska   
+
+Otwórz losowy wpis lub losowe znalezisko   
+https://losujwpis.ct8.pl/   
+      
+Autor: [@wigr](https://wykop.pl/ludzie/wigr)   
+Wpis na mirko: https://wykop.pl/wpis/74660781/maszyna-losujaca-wpisy-i-znaleziska   
+      
+---  
+      
+### Konwerter linków z YouTube'a na Wykop:      
+https://ytnawykop.ct8.pl/  
+      
+Autor: [@wigr](https://wykop.pl/ludzie/wigr)   
+Wpis na mirko: https://wykop.pl/wpis/74639339/konwerter-linkow-youtube   
+      
+---   
    
-Autor: [@wigr](https://wykop.pl/ludzie/wigr)
-Wpis na mirko: https://wykop.pl/wpis/74660781/maszyna-losujaca-wpisy-i-znaleziska
-   
----
-   
-### Konwerter linków z YouTube'a na Wykop:   
-https://ytnawykop.ct8.pl/
-   
-Autor: [@wigr](https://wykop.pl/ludzie/wigr)
-Wpis na mirko: https://wykop.pl/wpis/74639339/konwerter-linkow-youtube
-   
----
+  
 
 
-
----
    
-
-
----
-
-Więcej skryptów posortowanych wg daty aktualizacji znajdziesz na:
-https://greasyfork.org/en/scripts?filter_locale=0&q=wykop&sort=updated
+---   
+   
+Więcej skryptów posortowanych wg daty aktualizacji znajdziesz na:   
+https://greasyfork.org/en/scripts?filter_locale=0&q=wykop&sort=updated   
 
