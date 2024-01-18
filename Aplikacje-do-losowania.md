@@ -2,7 +2,7 @@
 
 
 
-### MirkoRandom:
+## MirkoRandom
 
 http://mirkorandom.x25.pl/
 
@@ -14,7 +14,7 @@ http://mirkorandom.x25.pl/
 
 
 
-### MirkoLoteria:
+## MirkoLoteria
 
 https://mirko.pro/mirko-loteria
 
