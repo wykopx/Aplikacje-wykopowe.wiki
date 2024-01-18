@@ -7,7 +7,7 @@ WYKOPOWE APLIKACJE
    
 # Skrypty JavaScript:
 
-## Wykop XS
+### Wykop XS
 Dziesiątki przydatnych funkcji usprawniających Wykop:   
 https://greasyfork.org/en/scripts/458860-wykop-xs
 
