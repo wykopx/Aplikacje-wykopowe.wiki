@@ -1,6 +1,13 @@
+## Wykop X MirkoLos 
 
 
+https://github.com/wykopx/WykopX/wiki/MirkoLos-i-MirkoWolacz
 
+![image](https://github.com/wykopx/Aplikacje-Wykopowe/assets/123825950/ab8f6c91-1e8b-421c-a812-c20f54f626dc)
+
+   
+---
+   
 
 ## MirkoRandom
 
