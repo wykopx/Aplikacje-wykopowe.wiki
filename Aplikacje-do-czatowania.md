@@ -1,6 +1,6 @@
 Aplikacje zamieniające Mikroblog w czat
 
-### MirkoCzat
+### Wykop X MirkoCzat
 
 https://github.com/wykopx/WykopX/wiki/MirkoCzat
 
