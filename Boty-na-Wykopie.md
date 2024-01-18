@@ -7,7 +7,9 @@ Profil: [autotldr](https://wykop.pl/ludzie/autotldr)
 Bot, który pod każdym znaleziskiem linkującym do artykułu dodaje komentarz zawierający jego streszczenie.   
 Streszczenie generowane jest przez AI    
    
-   
+Zobacz streszczenia bota @autotldr pod znaleziskami:
+https://wykop.pl/ludzie/autotldr/znaleziska/komentowane
+
 ---   
    
 ## ISS Tracker   
