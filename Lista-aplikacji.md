@@ -6,21 +6,32 @@
 
 ## Aplikacje webowe
 
-Otwóz losowy wpis lub losowe znalezisko:
+
+---
+   
+### Maszyna losujaca wpisy i znaleziska
+Otwórz losowy wpis lub losowe znalezisko:   
 https://losujwpis.ct8.pl/
+   
+Autor: [@wigr](https://wykop.pl/ludzie/wigr)
+Wpis na mirko: https://wykop.pl/wpis/74660781/maszyna-losujaca-wpisy-i-znaleziska
+   
+---
+   
+### Konwerter linków z YouTube'a na Wykop:   
+https://ytnawykop.ct8.pl/
+   
+Autor: [@wigr](https://wykop.pl/ludzie/wigr)
+Wpis na mirko: https://wykop.pl/wpis/74639339/konwerter-linkow-youtube
+   
+---
 
-Autor:
-https://wykop.pl/ludzie/wigr
-
-Wpis na mirko:
-https://wykop.pl/wpis/74639339/jak-byc-moze-wiecie-jesli-na-wykop-wklejacie-link-
 
 
 ---
-https://ytnawykop.ct8.pl/
-
-
-
+   
+---
+   
 # Skrypty JavaScript:
 
 ### Wykop XS
