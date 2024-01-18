@@ -6,6 +6,12 @@
 
 http://mirkorandom.x25.pl/
 
+![image](https://github.com/wykopx/Aplikacje-Wykopowe/assets/123825950/5c07828e-9857-46de-acb7-e0e552137746)
+
+
+
+---
+
 
 
 ### MirkoLoteria:
