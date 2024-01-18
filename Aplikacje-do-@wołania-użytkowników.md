@@ -3,6 +3,10 @@ Porównanie funkcji aplikacji do wołania użytkowników:
 
 https://github.com/wykopx/WykopX/wiki/MirkoLos-i-MirkoWolacz#porownanie-aplikacji-do-wolania-na-wykopie
    
+Autor: [xXdeepfriedXx](https://wykop.pl/ludzie/xXdeepfriedXx)
+Tag na wykopie: [#wykopwnowymstylu](https://wykop.pl/tag/wykopwnowymstylu)
+
+   
 ---
    
 
