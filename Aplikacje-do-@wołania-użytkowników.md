@@ -24,11 +24,16 @@ https://github.com/wykopx/WykopX/wiki/MirkoLos-i-MirkoWolacz
 
 ## Mirkowołacz
 
+Aplikacja webowa:
+https://mirkowolacz.x25.pl/
+
 Autor: [xXdeepfriedXx](https://wykop.pl/ludzie/xXdeepfriedXx)
    
 Wpis na mirko:
 https://go.wykopx.pl/70550111
 
+
+![image](https://github.com/wykopx/Aplikacje-Wykopowe/assets/123825950/48b42d95-0dd3-4fd8-99f1-a19d96cd7844)
 
 
 
@@ -36,10 +41,21 @@ https://go.wykopx.pl/70550111
 
 ## O, Wołacz!
 
-https://klocus.pl/wolacz/
-https://github.com/klocus/wolacz-browser-extension/tree/v2023.2.26
+Rozszerzenie do przeglądarki:
+https://github.com/klocus/wolacz-browser-extension/releases
 
 Autor: [klocus](https://wykop.pl/ludzie/klocus)
    
 Wpis na mirko:
 https://go.wykopx.pl/70550111
+
+
+
+---
+
+## Mirko Wołacz
+
+Aplikacja webowa:
+https://mirko.pro/mirko-wolacz
+
+![image](https://github.com/wykopx/Aplikacje-Wykopowe/assets/123825950/0ca856da-3567-4444-806f-a4654267735e)
