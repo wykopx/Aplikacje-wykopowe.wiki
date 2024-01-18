@@ -1,10 +1,10 @@
-# Wykopowe aplikacje
+WYKOPOWE APLIKACJE
 
-**Oto lista aplikacji, skryptów i rozszerzeń działających na Wykopie**
+**Oto lista aplikacji, skryptów i rozszerzeń działających na Wykopie w roku 2024**
 
 
 
-## Aplikacje webowe
+# Aplikacje webowe
 
 
 ---
