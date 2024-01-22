@@ -26,7 +26,7 @@ https://isstracker.pl/kontakt
 
 ---
 
-## ISS Tracker   
+## Januszowy Bot 
 Profil: [ISSTrackerPL](https://wykop.pl/ludzie/ISSTrackerPL)  
    
 Bot, który co trzy dni pokazuje w formie postępującego paska ile procent roku minęło od jego początku.
