@@ -25,8 +25,10 @@ https://wykop.pl/ludzie/autotldr/znaleziska/komentowane
 ## Wykop GPT 
 Profil: [@wykop-gpt](https://wykop.pl/ludzie/wykop-gpt)      
    
-Możesz zawołać bota @wykop-gpt w dowolnym wpisie lub komentarzu. Bot wykorzystując ChatGPT odpowie Tobie na zadane pytanie lub zachęci do rozmowy na wybrany przez Ciebie temat.    
-    
+Możesz zawołać bota @wykop-gpt w dowolnym wpisie lub komentarzu.    
+Bot spróbuje odpowiedzieć Tobie wysyłając odpowiednie zapytanie do ChatGPT i umieszczając odpowiedź w komentarzu.    
+Jeśli nie zadasz mu pytania, zachęci Cię do rozmowy na wybrany przez Ciebie temat.       
+       
 Zobacz komentarze bota @wykop-gpt pod wpisami:    
 https://wykop.pl/ludzie/wykop-gpt/wpisy/komentowane      
       
