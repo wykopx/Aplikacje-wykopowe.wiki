@@ -4,7 +4,7 @@ Na Wykopie istnieje kilka botów, które działają mniej lub bardziej automatyc
 # Boty wykorzystujące AI
 
 ## Auto TL;DR   
-Profil: [autotldr](https://wykop.pl/ludzie/autotldr)   
+Profil: [@autotldr](https://wykop.pl/ludzie/autotldr)   
    
 Bot, który pod każdym znaleziskiem linkującym do artykułu dodaje komentarz zawierający jego streszczenie.   
 Streszczenie generowane jest przez AI    
@@ -15,7 +15,7 @@ https://wykop.pl/ludzie/autotldr/znaleziska/komentowane
 ---   
       
 ## Wykop GPT 
-Profil: [wykop-gpt](https://wykop.pl/ludzie/wykop-gpt)   
+Profil: [@wykop-gpt](https://wykop.pl/ludzie/wykop-gpt)   
 
 Możesz zawołać bota @wykop-gpt w dowolnym wpisie lub komentarzu. Bot wykorzystując ChatGPT odpowie Tobie na zadane pytanie lub zachęci do rozmowy na wybrany przez Ciebie temat.
 
@@ -32,7 +32,7 @@ https://github.com/sheppard30/wykop-gpt-readme
       
    
 ## ISS Tracker   
-Profil: [ISSTrackerPL](https://wykop.pl/ludzie/ISSTrackerPL)  
+Profil: [@ISSTrackerPL](https://wykop.pl/ludzie/ISSTrackerPL)  
    
 Bot, który dodaje informacje i zbliżajacych się przelotach Międzynarodowej Stacji Kosmicznej nad terenem Polski wraz z informacjami o widoczności przelotu.   
    
@@ -46,7 +46,7 @@ https://isstracker.pl/kontakt
 ---
 
 ## Januszowy Bot 
-Profil: [ISSTrackerPL](https://wykop.pl/ludzie/ISSTrackerPL)  
+Profil: [@januszowybot](https://wykop.pl/ludzie/januszowybot)  
    
 Bot, który co trzy dni pokazuje w formie postępującego paska ile procent roku minęło od jego początku.
    
