@@ -39,6 +39,11 @@ Bot, który dodaje informacje i zbliżajacych się przelotach Międzynarodowej S
 Zobacz wpisy ISS TrackerPL na mikroblogu:   
 https://wykop.pl/ludzie/ISSTrackerPL/wpisy/dodane   
    
+   
+Tag bota:    
+#[isstrackerpl](https://wykop.pl/tag/isstrackerpl)
+https://wykop.pl/tag/isstrackerpl
+
 Strona www:     
 https://isstracker.pl/kontakt   
 
@@ -53,7 +58,8 @@ Bot, który co trzy dni pokazuje w formie postępującego paska ile procent roku
 Zobacz wpisy bota @januszowybot na mikroblogu:   
 https://wykop.pl/ludzie/januszowybot/wpisy/dodane   
    
-Tag bota: #[januszowybot](https://wykop.pl/tag/januszowybot)
+Tag bota:    
+#[januszowybot](https://wykop.pl/tag/januszowybot)   
 https://wykop.pl/tag/januszowybot
 
   
