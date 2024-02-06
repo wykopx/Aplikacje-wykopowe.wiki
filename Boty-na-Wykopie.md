@@ -15,15 +15,19 @@ https://wykop.pl/ludzie/autotldr/znaleziska/komentowane
 ---   
       
 ## Wykop GPT 
-Profil: [@wykop-gpt](https://wykop.pl/ludzie/wykop-gpt)   
-
-Możesz zawołać bota @wykop-gpt w dowolnym wpisie lub komentarzu. Bot wykorzystując ChatGPT odpowie Tobie na zadane pytanie lub zachęci do rozmowy na wybrany przez Ciebie temat.
-
-Zobacz komentarze bota @wykop-gpt pod wpisami:
-https://wykop.pl/ludzie/wykop-gpt/wpisy/komentowane
-
-Szczegóły funkcjonowania i możliwości bota @wykop-gpt na GitHubie autora:
+Profil: [@wykop-gpt](https://wykop.pl/ludzie/wykop-gpt)      
+   
+Możesz zawołać bota @wykop-gpt w dowolnym wpisie lub komentarzu. Bot wykorzystując ChatGPT odpowie Tobie na zadane pytanie lub zachęci do rozmowy na wybrany przez Ciebie temat.   
+   
+Zobacz komentarze bota @wykop-gpt pod wpisami:   
+https://wykop.pl/ludzie/wykop-gpt/wpisy/komentowane    
+   
+Szczegóły funkcjonowania i możliwości bota @wykop-gpt na GitHubie autora:   
 https://github.com/sheppard30/wykop-gpt-readme
+   
+   
+![image](https://github.com/wykopx/Aplikacje-wykopowe/assets/123825950/cd3860c3-c854-4c3e-8997-f9a7b4621678)
+
 
 
 ---   
