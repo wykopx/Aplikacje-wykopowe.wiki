@@ -11,25 +11,32 @@ Streszczenie generowane jest przez AI
    
 Zobacz streszczenia bota @autotldr pod znaleziskami:   
 https://wykop.pl/ludzie/autotldr/znaleziska/komentowane
+    
+    
+![image](https://github.com/wykopx/Aplikacje-wykopowe/assets/123825950/cfd52fa0-f9b9-44f8-b49c-4caaf578577f)
    
+    
+   
+
+
+
 ---   
       
 ## Wykop GPT 
 Profil: [@wykop-gpt](https://wykop.pl/ludzie/wykop-gpt)      
    
-Możesz zawołać bota @wykop-gpt w dowolnym wpisie lub komentarzu. Bot wykorzystując ChatGPT odpowie Tobie na zadane pytanie lub zachęci do rozmowy na wybrany przez Ciebie temat.   
+Możesz zawołać bota @wykop-gpt w dowolnym wpisie lub komentarzu. Bot wykorzystując ChatGPT odpowie Tobie na zadane pytanie lub zachęci do rozmowy na wybrany przez Ciebie temat.    
+    
+Zobacz komentarze bota @wykop-gpt pod wpisami:    
+https://wykop.pl/ludzie/wykop-gpt/wpisy/komentowane      
+      
+Szczegóły funkcjonowania i możliwości bota @wykop-gpt na GitHubie autora:      
+https://github.com/sheppard30/wykop-gpt-readme     
+    
+     
+![image](https://github.com/wykopx/Aplikacje-wykopowe/assets/123825950/e8e2ebca-db01-494d-9d73-4281295bcf3e)
    
-Zobacz komentarze bota @wykop-gpt pod wpisami:   
-https://wykop.pl/ludzie/wykop-gpt/wpisy/komentowane    
    
-Szczegóły funkcjonowania i możliwości bota @wykop-gpt na GitHubie autora:   
-https://github.com/sheppard30/wykop-gpt-readme
-   
-   
-![image](https://github.com/wykopx/Aplikacje-wykopowe/assets/123825950/cd3860c3-c854-4c3e-8997-f9a7b4621678)
-
-
-
 ---   
 
 # Inne boty 
@@ -42,16 +49,19 @@ Bot, który dodaje informacje i zbliżajacych się przelotach Międzynarodowej S
    
 Zobacz wpisy ISS TrackerPL na mikroblogu:   
 https://wykop.pl/ludzie/ISSTrackerPL/wpisy/dodane   
+     
+      
+Tag bota:      
+[#isstrackerpl](https://wykop.pl/tag/isstrackerpl)   
+https://wykop.pl/tag/isstrackerpl   
+   
+Strona www:        
+https://isstracker.pl/kontakt     
+      
+      
+![image](https://github.com/wykopx/Aplikacje-wykopowe/assets/123825950/5a1b2a6d-8d39-4b55-889f-09cddd1fab24)
    
    
-Tag bota:    
-#[isstrackerpl](https://wykop.pl/tag/isstrackerpl)
-https://wykop.pl/tag/isstrackerpl
-
-Strona www:     
-https://isstracker.pl/kontakt   
-
-
 ---
 
 ## Januszowy Bot 
@@ -63,13 +73,13 @@ Zobacz wpisy bota @januszowybot na mikroblogu:
 https://wykop.pl/ludzie/januszowybot/wpisy/dodane   
    
 Tag bota:    
-#[januszowybot](https://wykop.pl/tag/januszowybot)   
+[#januszowybot](https://wykop.pl/tag/januszowybot)   
 https://wykop.pl/tag/januszowybot
-
-  
-![image](https://github.com/wykopx/Aplikacje-wykopowe/assets/123825950/196b31db-0383-4585-a7a7-840d31e2d7f4)
-
-
+   
+     
+![image](https://github.com/wykopx/Aplikacje-wykopowe/assets/123825950/3d158b56-da2d-4880-b35f-7eef439a1c5d)
+   
+   
 
 
 
