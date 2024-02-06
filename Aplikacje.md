@@ -38,7 +38,7 @@ https://greasyfork.org/en/scripts/460794-wykop-profile-link
 
 ---
    
-### Maszyna losujaca wpisy i znaleziska   
+### Losowy wpis lub znalezisko
 
 Otwórz losowy wpis lub losowe znalezisko   
 https://losujwpis.ct8.pl/   
