@@ -27,6 +27,9 @@ https://github.com/sheppard30/wykop-gpt-readme
 
 
 ---   
+
+# Inne boty 
+      
    
 ## ISS Tracker   
 Profil: [ISSTrackerPL](https://wykop.pl/ludzie/ISSTrackerPL)  
