@@ -1,6 +1,8 @@
 Na Wykopie istnieje kilka botów, które działają mniej lub bardziej automatycznie:
 
    
+# Boty wykorzystujące AI (ChatGPT itp)
+
 ## Auto TL;DR   
 Profil: [autotldr](https://wykop.pl/ludzie/autotldr)   
    
@@ -9,6 +11,20 @@ Streszczenie generowane jest przez AI
    
 Zobacz streszczenia bota @autotldr pod znaleziskami:
 https://wykop.pl/ludzie/autotldr/znaleziska/komentowane
+   
+---   
+      
+## Wykop GPT 
+Profil: [wykop-gpt](https://wykop.pl/ludzie/wykop-gpt)   
+
+Możesz zawołać bota @wykop-gpt w dowolnym wpisie lub komentarzu. Bot wykorzystując ChatGPT odpowie Tobie na zadane pytanie lub zachęci do rozmowy na wybrany przez Ciebie temat.
+
+Zobacz komentarze bota @wykop-gpt pod wpisami:
+https://wykop.pl/ludzie/wykop-gpt/wpisy/komentowane
+
+Szczegóły funkcjonowania i możliwości bota @wykop-gpt na GitHubie autora:
+https://github.com/sheppard30/wykop-gpt-readme
+
 
 ---   
    
