@@ -1,7 +1,7 @@
 Na Wykopie istnieje kilka botów, które działają mniej lub bardziej automatycznie:
 
    
-# Boty wykorzystujące AI (ChatGPT itp)
+# Boty wykorzystujące AI
 
 ## Auto TL;DR   
 Profil: [autotldr](https://wykop.pl/ludzie/autotldr)   
