@@ -31,7 +31,12 @@ Jeśli nie zadasz mu pytania, zachęci Cię do rozmowy na wybrany przez Ciebie t
        
 Zobacz komentarze bota @wykop-gpt pod wpisami:    
 https://wykop.pl/ludzie/wykop-gpt/wpisy/komentowane      
-      
+  
+
+
+https://wykop.pl/wpis/74897161/wpis
+
+    
 Szczegóły funkcjonowania i możliwości bota @wykop-gpt na GitHubie autora:      
 https://github.com/sheppard30/wykop-gpt-readme     
     
@@ -39,6 +44,8 @@ https://github.com/sheppard30/wykop-gpt-readme
 ![image](https://github.com/wykopx/Aplikacje-wykopowe/assets/123825950/e8e2ebca-db01-494d-9d73-4281295bcf3e)
    
    
+
+
 ---   
 
 # Inne boty 
