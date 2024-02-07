@@ -51,6 +51,34 @@ https://github.com/sheppard30/wykop-gpt-readme
 # Inne boty 
       
    
+
+## Przypomnienie
+   
+Profil: [@Przypomnienie](https://wykop.pl/ludzie/Przypomnienie)     
+Dodaje: **KOMENTARZE**
+     
+Bot Przypomnienie zawoła Cię do wpisu lub znaleziska wybranego dnia lub po określonym czasie.
+Dodając wpis lub komentarz zawołaj bota @Przypomnienie opisując kiedy chcesz, żeby Cię zawołał np.:
+
+`Poproszę o @Przypomnienie za tydzień`
+
+
+   
+
+Zobacz komentarze bota @Przypomnienie na mikroblogu:   
+https://wykop.pl/ludzie/Przypomnienie/wpisy/komentowane
+     
+
+
+   
+![image](https://github.com/wykopx/Aplikacje-wykopowe/assets/123825950/79d5d307-a8a8-4a15-80c5-5439efbd2453)
+   
+   
+   
+--- 
+
+
+
 ## Dwie Linie Bot 
    
 Profil: [@DwieLinieBOTv3](https://wykop.pl/ludzie/DwieLinieBOTv3)      
