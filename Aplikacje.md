@@ -48,7 +48,7 @@ Wpis na mirko: https://wykop.pl/wpis/74660781/maszyna-losujaca-wpisy-i-znalezisk
       
 ---  
       
-### Konwerter linków z YouTube'a na Wykop:      
+### Konwerter linków YouTube      
 https://ytnawykop.ct8.pl/  
       
 Autor: [@wigr](https://wykop.pl/ludzie/wigr)   
