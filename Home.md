@@ -4,7 +4,7 @@
 Boty
 
 |  Nazwa 	|  Rodzaj aktywności 	|   	|   	|   	|
-|---	|---	|---	|---	|---	|
+|---	|:-------------:	|---	|---	|---	|
 | Auto TL;DR  	|  Komentarz pod znaleziskiem 	|   	|   	|   	|
 | Wykop GPT  	|  Odpowiedź na komentarz 	|   	|   	|   	|
 | PRzypomnienie  |  Odpowiedź na komentarz 	|   	|   	|   	|
