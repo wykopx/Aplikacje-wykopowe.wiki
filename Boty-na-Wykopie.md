@@ -51,6 +51,25 @@ https://github.com/sheppard30/wykop-gpt-readme
 # Inne boty 
       
    
+## Dwie Linie Bot 
+   
+Profil: [@DwieLinieBOTv3](https://wykop.pl/ludzie/DwieLinieBOTv3)      
+Dodaje: **WPISY**
+     
+Tworzy wpisy scalając tytuły dwóch znalezisk w jeden często zabawny lub zaskakujący tytuł.
+   
+
+Zobacz wpisy DwieLinieBOT na mikroblogu:   
+https://wykop.pl/ludzie/DwieLinieBOTv3/wpisy/dodane
+     
+Tag bota:      
+#[dwielinie](https://wykop.pl/tag/dwielinie)  
+https://wykop.pl/tag/dwielinie 
+   
+   
+--- 
+   
+   
 ## ISS Tracker   
 Profil: [@ISSTrackerPL](https://wykop.pl/ludzie/ISSTrackerPL)  
    
