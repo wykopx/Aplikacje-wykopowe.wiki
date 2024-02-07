@@ -67,6 +67,10 @@ Tag bota:
 https://wykop.pl/tag/dwielinie 
    
    
+![image](https://github.com/wykopx/Aplikacje-wykopowe/assets/123825950/79d5d307-a8a8-4a15-80c5-5439efbd2453)
+   
+   
+   
 --- 
    
    
