@@ -3,7 +3,7 @@
 
 Boty
 
-|  Nazwa 	|  Rodzaj aktywności 	|   	|   	|   	|
+|  Nazwa 	|  Rodzaj aktywności 	|   Tag wpisów bota 	|   	|   	|
 |---	|:-------------:	|---	|---	|---	|
 | Auto TL;DR  	|  Komentarz pod znaleziskiem 	|   	|   	|   	|
 | Wykop GPT  	|  Odpowiedź na komentarz 	|   	|   	|   	|
