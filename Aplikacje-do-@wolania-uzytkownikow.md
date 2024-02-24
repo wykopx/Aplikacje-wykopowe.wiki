@@ -8,7 +8,7 @@ https://github.com/wykopx/WykopX/wiki/MirkoLos-i-MirkoWolacz#porownanie-aplikacj
 ---
    
 
-## Wykop X Mirkowołacz
+# Wykop X Mirkowołacz
    
    
 Typ: **Rozszerzenie do przeglądarki**   
@@ -21,7 +21,7 @@ https://github.com/wykopx/WykopX/wiki/MirkoLos-i-MirkoWolacz
 ---
       
      
-## Mirkowołacz
+# Mirkowołacz
    
 Typ: **Aplikacja webowa**   
 https://mirkowolacz.x25.pl/   
@@ -40,7 +40,7 @@ https://go.wykopx.pl/70550111
 ---
       
    
-## O, Wołacz!  
+# O, Wołacz!  
    
 Typ: **Rozszerzenie do przeglądarki**   
 https://github.com/klocus/wolacz-browser-extension/releases   
@@ -60,7 +60,7 @@ https://go.wykopx.pl/.8g34V
 ---
       
    
-## Mirko Wołacz   
+# Mirko Wołacz   
    
 Typ: **Aplikacja webowa**   
 https://mirko.pro/mirko-wolacz  
@@ -72,7 +72,7 @@ https://mirko.pro/mirko-wolacz
 ---
       
    
-## WykopLists   
+# WykopLists   
       
 Typ: **Userscript**      
 https://github.com/devRJ45/wykop-scripts/raw/master/WykopLists.user.js     
