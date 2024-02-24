@@ -13,6 +13,7 @@ Tag na wykopie: [#wykopwnowymstylu](https://wykop.pl/tag/wykopwnowymstylu)
 ## Wykop X Mirkowołacz
 
 
+Typ: **Rozszerzenie do przeglądarki**
 https://github.com/wykopx/WykopX/wiki/MirkoLos-i-MirkoWolacz
 
 ![image](https://github.com/wykopx/Aplikacje-Wykopowe/assets/123825950/e26e2205-0475-4b08-900e-3f277b606064)
@@ -24,7 +25,7 @@ https://github.com/wykopx/WykopX/wiki/MirkoLos-i-MirkoWolacz
 
 ## Mirkowołacz
 
-Aplikacja webowa:
+Typ: **Aplikacja webowa**
 https://mirkowolacz.x25.pl/
 
 Autor: [xXdeepfriedXx](https://wykop.pl/ludzie/xXdeepfriedXx)
@@ -41,7 +42,7 @@ https://go.wykopx.pl/70550111
 
 ## O, Wołacz!
 
-Rozszerzenie do przeglądarki:
+Typ: **Rozszerzenie do przeglądarki**
 https://github.com/klocus/wolacz-browser-extension/releases
 
 Autor: [klocus](https://wykop.pl/ludzie/klocus)
@@ -55,7 +56,23 @@ https://go.wykopx.pl/70550111
 
 ## Mirko Wołacz
 
-Aplikacja webowa:
+Typ: **Aplikacja webowa**
 https://mirko.pro/mirko-wolacz
 
 ![image](https://github.com/wykopx/Aplikacje-Wykopowe/assets/123825950/0ca856da-3567-4444-806f-a4654267735e)
+
+
+
+---
+   
+## WykopLists
+   
+Typ: **Userscript**   
+https://github.com/devRJ45/wykop-scripts/raw/master/WykopLists.user.js   
+   
+   
+Autor: [RJ45](https://wykop.pl/ludzie/RJ45)
+   
+   
+Wpis na mirko:
+https://go.wykopx.pl/.9CqdZ
