@@ -1,4 +1,4 @@
-## Wykop X MirkoLos 
+# Wykop X MirkoLos 
 
 
 https://github.com/wykopx/WykopX/wiki/MirkoLos-i-MirkoWolacz
@@ -9,7 +9,7 @@ https://github.com/wykopx/WykopX/wiki/MirkoLos-i-MirkoWolacz
 ---
    
 
-## MirkoRandom
+# MirkoRandom
 
 http://mirkorandom.x25.pl/
 
@@ -21,7 +21,7 @@ http://mirkorandom.x25.pl/
 
 
 
-## MirkoLoteria
+# MirkoLoteria
 
 https://mirko.pro/mirko-loteria
 
@@ -34,7 +34,7 @@ https://mirko.pro/mirko-loteria
 --- 
    
  
-## MirkoLos (nie działa)
+# MirkoLos (nie działa)
 
 https://mirkolos.pw/
 
