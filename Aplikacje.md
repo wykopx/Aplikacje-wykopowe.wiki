@@ -20,16 +20,22 @@ Dodaje możliwość zwinięcia wpisów i komentarzy:
 https://greasyfork.org/en/scripts/484992-kraw%C4%99%C5%BCnik-v2-0   
    
    
+---
+   
 ### Ukryj znaleziska od Zielonek   
 https://greasyfork.org/en/scripts/482756-wykop-pl-ukryj-znaleziska-od-zielonek  
    
+   
+---
    
 ### Wykop Profile Link   
 Zamienia przycisk avatara w klikalny link otwierający Twój profil   
 https://greasyfork.org/en/scripts/460794-wykop-profile-link   
       
    
-       
+  
+---
+        
     
     
    
