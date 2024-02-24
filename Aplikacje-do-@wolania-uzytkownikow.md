@@ -28,7 +28,7 @@ https://mirkowolacz.x25.pl/
    
 Autor: [xXdeepfriedXx](https://wykop.pl/ludzie/xXdeepfriedXx)   
        
-Wpis na mirko:  
+Wpis autora na mirko:  
 https://go.wykopx.pl/70550111   
    
    
@@ -47,8 +47,12 @@ https://github.com/klocus/wolacz-browser-extension/releases
 
 Autor: [klocus](https://wykop.pl/ludzie/klocus)   
      
-Wpis na mirko:  
-https://go.wykopx.pl/70550111   
+Wpis autora na mirko:     
+https://go.wykopx.pl/.8g34V   
+   
+    
+![image](https://github.com/wykopx/Aplikacje-wykopowe/assets/123825950/1031bb84-1fdc-4c48-9931-66fdc6b57c3e)
+
    
 
    
@@ -77,7 +81,7 @@ https://github.com/devRJ45/wykop-scripts/raw/master/WykopLists.user.js
 Autor: [RJ45](https://wykop.pl/ludzie/RJ45)
      
      
-Wpis na mirko:   
+Wpis autora na mirko:   
 https://go.wykopx.pl/.9CqdZ   
    
 ![image](https://github.com/wykopx/Aplikacje-wykopowe/assets/123825950/b2a8385a-f50b-4388-b7fb-40afe3749936)   
