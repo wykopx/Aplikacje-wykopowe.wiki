@@ -27,8 +27,16 @@ Zamienia przycisk avatara w klikalny link otwierający Twój profil
 https://greasyfork.org/en/scripts/460794-wykop-profile-link
    
    
+       
+    
+    
    
-
+   
+Więcej skryptów posortowanych wg daty aktualizacji znajdziesz na:   
+https://greasyfork.org/en/scripts?filter_locale=0&q=wykop&sort=updated   
+   
+   
+   
 ---
     
    
@@ -63,7 +71,5 @@ https://mirko.pro/mirko-anonim
 
    
 ---   
-   
-Więcej skryptów posortowanych wg daty aktualizacji znajdziesz na:   
-https://greasyfork.org/en/scripts?filter_locale=0&q=wykop&sort=updated   
+
 
