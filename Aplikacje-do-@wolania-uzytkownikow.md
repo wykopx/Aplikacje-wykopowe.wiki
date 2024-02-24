@@ -18,11 +18,11 @@ https://github.com/wykopx/WykopX/wiki/MirkoLos-i-MirkoWolacz
 
 ![image](https://github.com/wykopx/Aplikacje-Wykopowe/assets/123825950/e26e2205-0475-4b08-900e-3f277b606064)
    
-
-
----
    
-
+  
+---
+      
+   
 ## Mirkowołacz
 
 Typ: **Aplikacja webowa**
@@ -37,9 +37,11 @@ https://go.wykopx.pl/70550111
 ![image](https://github.com/wykopx/Aplikacje-Wykopowe/assets/123825950/48b42d95-0dd3-4fd8-99f1-a19d96cd7844)
 
 
-
+   
+  
 ---
-
+      
+   
 ## O, Wołacz!
 
 Typ: **Rozszerzenie do przeglądarki**
@@ -51,9 +53,11 @@ Wpis na mirko:
 https://go.wykopx.pl/70550111
 
 
-
+   
+  
 ---
-
+      
+   
 ## Mirko Wołacz
 
 Typ: **Aplikacja webowa**
@@ -61,9 +65,10 @@ https://mirko.pro/mirko-wolacz
 
 ![image](https://github.com/wykopx/Aplikacje-Wykopowe/assets/123825950/0ca856da-3567-4444-806f-a4654267735e)
 
-
-
+   
+  
 ---
+      
    
 ## WykopLists
    
@@ -72,7 +77,11 @@ https://github.com/devRJ45/wykop-scripts/raw/master/WykopLists.user.js
    
    
 Autor: [RJ45](https://wykop.pl/ludzie/RJ45)
+     
+     
+Wpis na mirko:   
+https://go.wykopx.pl/.9CqdZ   
    
-   
-Wpis na mirko:
-https://go.wykopx.pl/.9CqdZ
+![image](https://github.com/wykopx/Aplikacje-wykopowe/assets/123825950/b2a8385a-f50b-4388-b7fb-40afe3749936)   
+  
+  
