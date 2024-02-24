@@ -21,7 +21,7 @@ https://github.com/wykopx/WykopX/wiki/MirkoLos-i-MirkoWolacz
 ---
       
      
-# Mirkowołacz
+# Mirkowołacz x25
    
 Typ: **Aplikacja webowa**   
 https://mirkowolacz.x25.pl/   
