@@ -49,8 +49,10 @@ Autor: [klocus](https://wykop.pl/ludzie/klocus)
      
 Wpis autora na mirko:     
 https://go.wykopx.pl/.8g34V   
-   
-    
+     
+GitHub:    
+https://github.com/klocus/wolacz-browser-extension/releases   
+       
 ![image](https://github.com/wykopx/Aplikacje-wykopowe/assets/123825950/1031bb84-1fdc-4c48-9931-66fdc6b57c3e)
 
    
