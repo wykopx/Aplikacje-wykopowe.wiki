@@ -41,8 +41,7 @@ https://greasyfork.org/en/scripts/460794-wykop-profile-link
    
    
 Więcej skryptów posortowanych wg daty aktualizacji znajdziesz na:   
-https://greasyfork.org/en/scripts?filter_locale=0&q=wykop&sort=updated   
-   
+https://greasyfork.org/en/scripts?q=wykop&sort=updated   
    
    
 ---
