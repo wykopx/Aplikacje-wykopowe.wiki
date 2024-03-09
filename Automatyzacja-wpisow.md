@@ -2,14 +2,16 @@
 
 ## Bookmeter
 
-Dodaje wpisy Twoich przeczytanych i ocenionych książek   
+Dodaje wpisy Twoich przeczytanych i ocenionych książek.    
+Zerknij na tabele statystyk i podsumowań oraz na tagi #bookmeter    
+aby zobaczyć ile i jakie książki czytają użytkownicy Wykopu   
 
-|  Nazwa 	|  
+|  Nazwa 	|       |
 |---	|---	|
 | Autor   |  @[xXdeepfriedXx](https://wykop.pl/ludzie/xXdeepfriedXx)   |
-| Autor   |  @[xXdeepfriedXx](https://wykop.pl/ludzie/xXdeepfriedXx)   |
-| Autor   |  @[xXdeepfriedXx](https://wykop.pl/ludzie/xXdeepfriedXx)   |
+| |  |
 | Aplikacja  | https://bookmeter.pl  |
+| |  |
 | Wpis na Mikroblogu  |  https://wykop.pl/wpis/74501725/bookmeter    |
 | |  |
 | Tag  |  #[bookmeter](https://wykop.pl/tag/bookmeter)      |
