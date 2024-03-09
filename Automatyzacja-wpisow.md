@@ -5,7 +5,7 @@
 Dodaje wpisy Twoich przeczytanych i ocenionych książek   
 
 |  Nazwa 	|  
-|---	|:-------------:	|---	|---	|---	|
+|---	|---	|
 | Autor   |  @[xXdeepfriedXx](https://wykop.pl/ludzie/xXdeepfriedXx)   |
 | Autor   |  @[xXdeepfriedXx](https://wykop.pl/ludzie/xXdeepfriedXx)   |
 | Autor   |  @[xXdeepfriedXx](https://wykop.pl/ludzie/xXdeepfriedXx)   |
