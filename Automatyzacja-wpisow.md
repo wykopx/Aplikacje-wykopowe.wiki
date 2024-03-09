@@ -22,6 +22,8 @@ aby zobaczyć ile i jakie książki czytają użytkownicy Wykopu
 | Tabela Podsumowania  | https://bookmeter.pl/podsumowanie/ |
 
 
+Przykładowy wpis dodawany przez tę aplikację:   
+![image](https://github.com/wykopx/Aplikacje-wykopowe/assets/123825950/26b3e2dc-1879-4aaa-82ee-066eb58ecda5)
 
    
 
