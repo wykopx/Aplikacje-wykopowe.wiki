@@ -1,6 +1,6 @@
-# 
 
-## 💑Mirek Szuka Żony
+
+# 💑Mirek Szuka Żony
 
 ![image](https://github.com/wykopx/Aplikacje-wykopowe/assets/123825950/c8dfd0f7-747a-44cc-aeed-6860949fa2a4)
 
@@ -27,11 +27,7 @@
 
 
 
-
-
-# Tworzenie automatycznych wpisów
-
-## 📚Bookmeter
+# 📚Bookmeter
 
 Aplikacja, która automatyzuje dodawanie wpisów o Twoich przeczytanych i ocenionych książkach.   
        
@@ -61,9 +57,7 @@ Przykładowy wpis dodawany przez tę aplikację:
 
 
 
-
-
-## Wykop Aktywny
+# Wykop Aktywny
 
 |  Nazwa 	|       |
 |---	|---	|
@@ -82,7 +76,7 @@ Przykładowy wpis dodawany przez tę aplikację:
 
 
 
-### 🚴‍♂️Rowerowyrownik
+## 🚴‍♂️Rowerowyrownik
 
 |  Nazwa 	|       |
 |---	|---	|
@@ -100,7 +94,7 @@ Przykładowy wpis dodawany przez tę aplikację:
 
 
 
-### 🏃‍♂️Sztafeta
+## 🏃‍♂️Sztafeta
 
 |  Nazwa 	|       |
 |---	|---	|
@@ -116,7 +110,7 @@ Przykładowy wpis dodawany przez tę aplikację:
 
 
 
-### Stacjonarny Rownik
+## Stacjonarny Rownik
 
 |  Nazwa 	|       |
 |---	|---	|
@@ -132,7 +126,7 @@ Przykładowy wpis dodawany przez tę aplikację:
 
 
 
-### 🌙Ksiezycowy Spacer
+## 🌙Ksiezycowy Spacer
 
 |  Nazwa 	|       |
 |---	|---	|
@@ -148,7 +142,7 @@ Przykładowy wpis dodawany przez tę aplikację:
 
 
 
-### 🏊‍♂️Plywaj z Wykopem 
+## 🏊‍♂️Plywaj z Wykopem 
 
 |  Nazwa 	|       |
 |---	|---	|
