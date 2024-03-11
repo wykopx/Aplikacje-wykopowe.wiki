@@ -54,6 +54,26 @@ Przykładowy wpis dodawany przez tę aplikację:
 
    
 
+# Barylka Krwi
+
+Aplikacja pozwalająca na dodawanie wpisów z informacjami o oddanej krwii.
+
+
+![image](https://github.com/wykopx/Aplikacje-wykopowe/assets/123825950/989a96d1-aa4d-48dd-b7a4-919f3b3d7660)
+
+ 
+
+|  Nazwa 	|       |
+|---	|---	|
+| Autor   |  @[KrwawyBot](https://wykop.pl/ludzie/KrwawyBot)   |
+| |  |
+| Aplikacja  | https://barylkakrwi.org/skrypt  |
+| |  |
+| Tag  |  #[barylkakrwi](https://wykop.pl/tag/barylkakrwi)      |
+| |  |
+| Wpis na Mikroblogu  |  https://wykop.pl/wpis/74501725/bookmeter    |
+| Przykładowy wpis  |  https://wykop.pl/wpis/49653241/    |
+
 
 
 
