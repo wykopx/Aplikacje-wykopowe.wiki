@@ -18,12 +18,10 @@
 | |  |
 
 
-
-
-
-
-
-
+   
+   
+---
+   
 
 
 
@@ -52,7 +50,11 @@ aby zobaczyć ile i jakie książki czytają użytkownicy Wykopu
 Przykładowy wpis dodawany przez tę aplikację:   
 ![image](https://github.com/wykopx/Aplikacje-wykopowe/assets/123825950/26b3e2dc-1879-4aaa-82ee-066eb58ecda5)
 
+      
    
+---
+   
+
 
 ## 🩸Barylka Krwi
 
@@ -75,7 +77,12 @@ Aplikacja pozwalająca na dodawanie wpisów z informacjami o oddanej krwii.
 | Przykładowy wpis  |  https://wykop.pl/wpis/49653241/    |
 
 
-
+Zobacz też informacje o wykopowym bocie **@KrwawyBot**:   
+https://github.com/wykopx/Aplikacje-wykopowe/wiki/Boty-na-Wykopie#krwawy-bot
+   
+   
+---
+   
 
 ## Wykop Aktywny
 
