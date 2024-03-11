@@ -76,7 +76,7 @@ Przykładowy wpis dodawany przez tę aplikację:
 
 
 
-## 🚲Rowerowyrownik
+## 🚲Rowerowy rownik
 
 |  Nazwa 	|       |
 |---	|---	|
@@ -92,7 +92,7 @@ Przykładowy wpis dodawany przez tę aplikację:
 | Lista uczestników   | https://www.rowerowyrownik.pl/kwadraty.php |
 
 
-## 🚲Stacjonarny Rownik
+## 🚲Stacjonarny rownik
 
 |  Nazwa 	|       |
 |---	|---	|
@@ -126,7 +126,7 @@ Przykładowy wpis dodawany przez tę aplikację:
 
 
 
-## 🌙Ksiezycowy Spacer
+## 🌙Ksiezycowy spacer
 
 |  Nazwa 	|       |
 |---	|---	|
@@ -142,7 +142,7 @@ Przykładowy wpis dodawany przez tę aplikację:
 
 
 
-## 🏊‍♂️Plywaj z Wykopem 
+## 🏊‍♂️ Plywaj z Wykopem 
 
 |  Nazwa 	|       |
 |---	|---	|
