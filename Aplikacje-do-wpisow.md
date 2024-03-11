@@ -1,3 +1,34 @@
+# 
+
+## Mirek Szuka Żony
+
+![image](https://github.com/wykopx/Aplikacje-wykopowe/assets/123825950/c8dfd0f7-747a-44cc-aeed-6860949fa2a4)
+
+|  Nazwa 	|       |
+|---	|---	|
+| Aplikacja  | https://mirekszuka.pl  |
+| |  |
+| Tag  |  #[mirekszukazony](https://wykop.pl/tag/mirekszukazony)      |
+| |  |
+| Autor   |  @[kultimonto](https://wykop.pl/ludzie/kultimonto)   |
+| Autor   |  @[LeVentLeCri](https://wykop.pl/ludzie/LeVentLeCri)   |
+| |  |
+| Wpis na Mikroblogu  |  https://wykop.pl/wpis/48416277/mirek-szuka-zony-instrukcja    |
+| Wpis na Mikroblogu  |  https://wykop.pl/wpis/70463805/mirek-szuka-zony-2024    |
+| |  |
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Tworzenie automatycznych wpisów
 
 ## Bookmeter
@@ -13,10 +44,10 @@ aby zobaczyć ile i jakie książki czytają użytkownicy Wykopu
 | |  |
 | Aplikacja  | https://bookmeter.pl  |
 | |  |
-| Wpis na Mikroblogu  |  https://wykop.pl/wpis/74501725/bookmeter    |
-| |  |
 | Tag  |  #[bookmeter](https://wykop.pl/tag/bookmeter)      |
 | Tag  |  #[popularnonaukowabookmeter](https://wykop.pl/tag/popularnonaukowabookmeter)       |
+| |  |
+| Wpis na Mikroblogu  |  https://wykop.pl/wpis/74501725/bookmeter    |
 | |  |
 | Tabela Statystyk  | https://bookmeter.pl/tabela/ |
 | Tabela Podsumowania  | https://bookmeter.pl/podsumowanie/ |
@@ -33,11 +64,11 @@ Przykładowy wpis dodawany przez tę aplikację:
 |---	|---	|
 | Autor   |  @[jagodowy_krol](https://wykop.pl/ludzie/jagodowy_krol)   |
 | |  |
+| Tag  |  #[rowerowyrownik](https://wykop.pl/tag/rowerowyrownik)      |
+| |  |
 | Aplikacja  | https://rowerowyrownik.pl/  |
 | |  |
 | Wpis na Mikroblogu  |  https://wykop.pl/wpis/74501725/bookmeter    |
-| |  |
-| Tag  |  #[rowerowyrownik](https://wykop.pl/tag/rowerowyrownik)      |
 | |  |
 | Statystyki uczestników  |  https://www.rowerowyrownik.pl/statystyki.php |
 | Lista uczestników   | https://www.rowerowyrownik.pl/kwadraty.php |
@@ -45,19 +76,17 @@ Przykładowy wpis dodawany przez tę aplikację:
 
 
 
-  ## Sztafetastats
-
-
+## Sztafetastats
 
 |  Nazwa 	|       |
 |---	|---	|
 | Autor   |  @[jagodowy_krol](https://wykop.pl/ludzie/jagodowy_krol)   |
 | |  |
-| Aplikacja  | https://sztafetastats.pl/  |
+| Tag  |  #[sztafeta](https://wykop.pl/tag/sztafeta)      |
+| |  |
+| Aplikacja  | https://sztafetastats.pl  |
 | |  |
 | Wpis na Mikroblogu  |      |
-| |  |
-| Tag  |  #[sztafeta](https://wykop.pl/tag/sztafeta)      |
 | |  |
 | Statystyki |  https://sztafetastats.pl/ |
 
@@ -74,10 +103,10 @@ Przykładowy wpis dodawany przez tę aplikację:
 | |  |
 | Aplikacja  | https://wykopaktywny.pl/  |
 | |  |
-| Wpis na Mikroblogu  |  https://wykop.pl/wpis/74501725/bookmeter    |
-| |  |
 | Tag  |  #[wykopaktywny](https://wykop.pl/tag/wykopaktywny)      |
-  
+| |  |
+| Wpis na Mikroblogu  |  https://wykop.pl/wpis/74501725/bookmeter    |
+
 
 
 
