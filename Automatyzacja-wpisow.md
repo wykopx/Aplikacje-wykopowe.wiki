@@ -27,6 +27,41 @@ Przykładowy wpis dodawany przez tę aplikację:
 
    
 
+## Rowerowyrownik
+
+|  Nazwa 	|       |
+|---	|---	|
+| Autor   |  @[jagodowy_krol](https://wykop.pl/ludzie/jagodowy_krol)   |
+| |  |
+| Aplikacja  | https://rowerowyrownik.pl/  |
+| |  |
+| Wpis na Mikroblogu  |  https://wykop.pl/wpis/74501725/bookmeter    |
+| |  |
+| Tag  |  #[rowerowyrownik](https://wykop.pl/tag/rowerowyrownik)      |
+| |  |
+| Statystyki uczestników  |  https://www.rowerowyrownik.pl/statystyki.php |
+| Lista uczestników   | https://www.rowerowyrownik.pl/kwadraty.php |
+
+
+
+
+  
+
+
+
+
+
+## Wykopaktywny
+
+|  Nazwa 	|       |
+|---	|---	|
+| Autor   |  @[kebab_z_ostrym](https://wykop.pl/ludzie/kebab_z_ostrym)   |
+| |  |
+| Aplikacja  | https://wykopaktywny.pl/  |
+| |  |
+| Wpis na Mikroblogu  |  https://wykop.pl/wpis/74501725/bookmeter    |
+| |  |
+| Tag  |  #[wykopaktywny](https://wykop.pl/tag/wykopaktywny)      |
   
 
 
