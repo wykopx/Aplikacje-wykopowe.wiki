@@ -1,6 +1,6 @@
 # 
 
-## Mirek Szuka Żony
+## 💑Mirek Szuka Żony
 
 ![image](https://github.com/wykopx/Aplikacje-wykopowe/assets/123825950/c8dfd0f7-747a-44cc-aeed-6860949fa2a4)
 
@@ -31,7 +31,7 @@
 
 # Tworzenie automatycznych wpisów
 
-## Bookmeter
+## 📚Bookmeter
 
 Aplikacja, która automatyzuje dodawanie wpisów o Twoich przeczytanych i ocenionych książkach.   
        
@@ -58,7 +58,31 @@ Przykładowy wpis dodawany przez tę aplikację:
 
    
 
-## Rowerowyrownik
+
+
+
+
+
+## Wykop Aktywny
+
+|  Nazwa 	|       |
+|---	|---	|
+| Autor   |  @[kebab_z_ostrym](https://wykop.pl/ludzie/kebab_z_ostrym)   |
+| |  |
+| Aplikacja  | https://wykopaktywny.pl/  |
+| |  |
+| Tag  |  #[wykopaktywny](https://wykop.pl/tag/wykopaktywny)      |
+| |  |
+| Wpis na Mikroblogu  |  https://wykop.pl/wpis/74501725/bookmeter    |
+
+   
+
+![image](https://github.com/wykopx/Aplikacje-wykopowe/assets/123825950/09d0e4e0-db5a-47c7-af12-226f9c19bb66)
+
+
+
+
+### 🚴‍♂️Rowerowyrownik
 
 |  Nazwa 	|       |
 |---	|---	|
@@ -76,7 +100,7 @@ Przykładowy wpis dodawany przez tę aplikację:
 
 
 
-## Sztafetastats
+### 🏃‍♂️Sztafeta
 
 |  Nazwa 	|       |
 |---	|---	|
@@ -88,28 +112,54 @@ Przykładowy wpis dodawany przez tę aplikację:
 | |  |
 | Wpis na Mikroblogu  |      |
 | |  |
-| Statystyki |  https://sztafetastats.pl/ |
+| Statystyki |  https://sztafetastats.pl |
 
 
 
-
-
-
-## Wykopaktywny
+### Stacjonarny Rownik
 
 |  Nazwa 	|       |
 |---	|---	|
-| Autor   |  @[kebab_z_ostrym](https://wykop.pl/ludzie/kebab_z_ostrym)   |
+| Autor   |    |
 | |  |
-| Aplikacja  | https://wykopaktywny.pl/  |
+| Tag  |  #[sztafeta](https://wykop.pl/tag/stacjonarnyrownik)      |
 | |  |
-| Tag  |  #[wykopaktywny](https://wykop.pl/tag/wykopaktywny)      |
+| Aplikacja  |   |
 | |  |
-| Wpis na Mikroblogu  |  https://wykop.pl/wpis/74501725/bookmeter    |
+| Wpis na Mikroblogu  |      |
+| |  |
+| Statystyki |   |
 
 
 
+### 🌙Ksiezycowy Spacer
+
+|  Nazwa 	|       |
+|---	|---	|
+| Autor   |    |
+| |  |
+| Tag  |  #[ksiezycowyspacer](https://wykop.pl/tag/ksiezycowyspacer)      |
+| |  |
+| Aplikacja  |   |
+| |  |
+| Wpis na Mikroblogu  |      |
+| |  |
+| Statystyki |   |
 
 
+
+### 🏊‍♂️Plywaj z Wykopem 
+
+|  Nazwa 	|       |
+|---	|---	|
+| Autor   |    |
+| |  |
+| Tag  |  #[plywajzwykopem](https://wykop.pl/tag/plywajzwykopem)      |
+| |  |
+| Aplikacja  |   |
+| |  |
+| Wpis na Mikroblogu  |      |
+| |  |
+| Statystyki |   |
 
 
