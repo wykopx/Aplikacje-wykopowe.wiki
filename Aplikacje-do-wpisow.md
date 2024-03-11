@@ -1,6 +1,6 @@
 
 
-## 💑Mirek Szuka Żony
+## 💑Mirek szuka zony
 
 ![image](https://github.com/wykopx/Aplikacje-wykopowe/assets/123825950/c8dfd0f7-747a-44cc-aeed-6860949fa2a4)
 
