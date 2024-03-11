@@ -3,7 +3,7 @@ Na Wykopie istnieje kilka botów, które działają mniej lub bardziej automatyc
    
 # Boty wykorzystujące AI
 
-## Auto TL;DR   
+## 🤖Auto TL;DR   
 Profil: [@autotldr](https://wykop.pl/ludzie/autotldr)   
    
 Bot, który pod każdym znaleziskiem linkującym do artykułu dodaje komentarz zawierający jego streszczenie.   
@@ -22,7 +22,7 @@ https://wykop.pl/ludzie/autotldr/znaleziska/komentowane
 
 ---   
       
-## Wykop GPT 
+## 🤖Wykop GPT 
 Profil: [@wykop-gpt](https://wykop.pl/ludzie/wykop-gpt)      
    
 Możesz zawołać bota @wykop-gpt w dowolnym wpisie lub komentarzu.    
@@ -52,7 +52,7 @@ https://github.com/sheppard30/wykop-gpt-readme
       
    
 
-## Przypomnienie
+## 🔔Przypomnienie
    
 Profil: [@Przypomnienie](https://wykop.pl/ludzie/Przypomnienie)     
 Dodaje: **KOMENTARZE**
@@ -79,7 +79,7 @@ https://wykop.pl/ludzie/Przypomnienie/wpisy/komentowane
 
 
 
-## Dwie Linie Bot 
+## 🖇Dwie Linie Bot 
    
 Profil: [@DwieLinieBOTv3](https://wykop.pl/ludzie/DwieLinieBOTv3)      
 Dodaje: **WPISY**
@@ -102,7 +102,7 @@ https://wykop.pl/tag/dwielinie
 --- 
    
    
-## ISS Tracker   
+## 🛰ISS Tracker   
 Profil: [@ISSTrackerPL](https://wykop.pl/ludzie/ISSTrackerPL)  
    
 Bot, który dodaje informacje i zbliżajacych się przelotach Międzynarodowej Stacji Kosmicznej nad terenem Polski wraz z informacjami o widoczności przelotu.   
@@ -124,7 +124,7 @@ https://isstracker.pl/kontakt
    
 ---
 
-## Januszowy Bot 
+## 📅Januszowy Bot 
 Profil: [@januszowybot](https://wykop.pl/ludzie/januszowybot)  
    
 Bot, który co trzy dni pokazuje w formie postępującego paska ile procent roku minęło od jego początku.
@@ -142,7 +142,7 @@ https://wykop.pl/tag/januszowybot
    
 ---
 
-## Krwawy Bot
+## 🩸Krwawy Bot
 
 Profil: [@KrwawyBot](https://wykop.pl/ludzie/KrwawyBot)  
 
