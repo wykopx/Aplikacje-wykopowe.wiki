@@ -87,11 +87,11 @@ Aplikacja pozwalająca na dodawanie wpisów z informacjami o oddanej krwii.
 
 |  Nazwa 	|       |
 |---	|---	|
-| Autor   |  @[KrwawyBot](https://wykop.pl/ludzie/KrwawyBot)   |
-| |  |
 | Aplikacja  | https://barylkakrwi.org/skrypt  |
 | |  |
 | Tag  |  #[barylkakrwi](https://wykop.pl/tag/barylkakrwi)      |
+| |  |
+| Autor   |  @[KrwawyBot](https://wykop.pl/ludzie/KrwawyBot)   |
 | |  |
 | Wpis na Mikroblogu  |  https://wykop.pl/wpis/74501725/bookmeter    |
 | Przykładowy wpis  |  https://wykop.pl/wpis/49653241/    |
@@ -108,11 +108,11 @@ https://github.com/wykopx/Aplikacje-wykopowe/wiki/Boty-na-Wykopie#krwawy-bot
 
 |  Nazwa 	|       |
 |---	|---	|
-| Autor   |  @[kebab_z_ostrym](https://wykop.pl/ludzie/kebab_z_ostrym)   |
-| |  |
 | Aplikacja  | https://wykopaktywny.pl/  |
 | |  |
 | Tag  |  #[wykopaktywny](https://wykop.pl/tag/wykopaktywny)      |
+| |  |
+| Autor   |  @[kebab_z_ostrym](https://wykop.pl/ludzie/kebab_z_ostrym)   |
 | |  |
 | Wpis na Mikroblogu  |  https://wykop.pl/wpis/74501725/bookmeter    |
 
@@ -127,11 +127,11 @@ https://github.com/wykopx/Aplikacje-wykopowe/wiki/Boty-na-Wykopie#krwawy-bot
 
 |  Nazwa 	|       |
 |---	|---	|
-| Autor   |  @[jagodowy_krol](https://wykop.pl/ludzie/jagodowy_krol)   |
+| Aplikacja  | https://rowerowyrownik.pl/  |
 | |  |
 | Tag  |  #[rowerowyrownik](https://wykop.pl/tag/rowerowyrownik)      |
 | |  |
-| Aplikacja  | https://rowerowyrownik.pl/  |
+| Autor   |  @[jagodowy_krol](https://wykop.pl/ludzie/jagodowy_krol)   |
 | |  |
 | Wpis na Mikroblogu  |  https://wykop.pl/wpis/74501725/bookmeter    |
 | |  |
@@ -143,11 +143,11 @@ https://github.com/wykopx/Aplikacje-wykopowe/wiki/Boty-na-Wykopie#krwawy-bot
 
 |  Nazwa 	|       |
 |---	|---	|
-| Autor   |    |
+| Aplikacja  |   |
 | |  |
 | Tag  |  #[sztafeta](https://wykop.pl/tag/stacjonarnyrownik)      |
 | |  |
-| Aplikacja  |   |
+| Autor   |    |
 | |  |
 | Wpis na Mikroblogu  |      |
 | |  |
@@ -160,11 +160,11 @@ https://github.com/wykopx/Aplikacje-wykopowe/wiki/Boty-na-Wykopie#krwawy-bot
 
 |  Nazwa 	|       |
 |---	|---	|
-| Autor   |  @[jagodowy_krol](https://wykop.pl/ludzie/jagodowy_krol)   |
+| Aplikacja  | https://sztafetastats.pl  |
 | |  |
 | Tag  |  #[sztafeta](https://wykop.pl/tag/sztafeta)      |
 | |  |
-| Aplikacja  | https://sztafetastats.pl  |
+| Autor   |  @[jagodowy_krol](https://wykop.pl/ludzie/jagodowy_krol)   |
 | |  |
 | Wpis na Mikroblogu  |      |
 | |  |
@@ -177,11 +177,11 @@ https://github.com/wykopx/Aplikacje-wykopowe/wiki/Boty-na-Wykopie#krwawy-bot
 
 |  Nazwa 	|       |
 |---	|---	|
-| Autor   |    |
+| Aplikacja  |   |
 | |  |
 | Tag  |  #[ksiezycowyspacer](https://wykop.pl/tag/ksiezycowyspacer)      |
 | |  |
-| Aplikacja  |   |
+| Autor   |    |
 | |  |
 | Wpis na Mikroblogu  |      |
 | |  |
@@ -193,11 +193,11 @@ https://github.com/wykopx/Aplikacje-wykopowe/wiki/Boty-na-Wykopie#krwawy-bot
 
 |  Nazwa 	|       |
 |---	|---	|
-| Autor   |    |
+| Aplikacja  |   |
 | |  |
 | Tag  |  #[plywajzwykopem](https://wykop.pl/tag/plywajzwykopem)      |
 | |  |
-| Aplikacja  |   |
+| Autor   |    |
 | |  |
 | Wpis na Mikroblogu  |      |
 | |  |
