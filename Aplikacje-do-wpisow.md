@@ -142,7 +142,7 @@ Przykładowy wpis dodawany przez tę aplikację:
 
 
 
-## 🏊‍♂️ Plywaj z Wykopem 
+## 🏊‍♂️Plywaj z Wykopem 
 
 |  Nazwa 	|       |
 |---	|---	|
