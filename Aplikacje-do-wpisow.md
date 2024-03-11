@@ -76,7 +76,7 @@ Przykładowy wpis dodawany przez tę aplikację:
 
 
 
-## 🚴‍♂️Rowerowyrownik
+## 🚲Rowerowyrownik
 
 |  Nazwa 	|       |
 |---	|---	|
@@ -90,6 +90,21 @@ Przykładowy wpis dodawany przez tę aplikację:
 | |  |
 | Statystyki uczestników  |  https://www.rowerowyrownik.pl/statystyki.php |
 | Lista uczestników   | https://www.rowerowyrownik.pl/kwadraty.php |
+
+
+## 🚲Stacjonarny Rownik
+
+|  Nazwa 	|       |
+|---	|---	|
+| Autor   |    |
+| |  |
+| Tag  |  #[sztafeta](https://wykop.pl/tag/stacjonarnyrownik)      |
+| |  |
+| Aplikacja  |   |
+| |  |
+| Wpis na Mikroblogu  |      |
+| |  |
+| Statystyki |   |
 
 
 
@@ -108,21 +123,6 @@ Przykładowy wpis dodawany przez tę aplikację:
 | |  |
 | Statystyki |  https://sztafetastats.pl |
 
-
-
-## Stacjonarny Rownik🚲
-
-|  Nazwa 	|       |
-|---	|---	|
-| Autor   |    |
-| |  |
-| Tag  |  #[sztafeta](https://wykop.pl/tag/stacjonarnyrownik)      |
-| |  |
-| Aplikacja  |   |
-| |  |
-| Wpis na Mikroblogu  |      |
-| |  |
-| Statystyki |   |
 
 
 
