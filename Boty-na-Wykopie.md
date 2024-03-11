@@ -144,6 +144,8 @@ https://wykop.pl/tag/januszowybot
 
 ## 🩸Krwawy Bot
   
+![image](https://github.com/wykopx/Aplikacje-wykopowe/assets/123825950/8b1db5ed-4677-4c1f-a519-0aa738cff502)
+   
 Profil: [@KrwawyBot](https://wykop.pl/ludzie/KrwawyBot)    
    
 Bot dodający wpisy z informacją o stanie baryłki krwii zebranej w akcji krwiodawstwa Baryłka Krwi.  
