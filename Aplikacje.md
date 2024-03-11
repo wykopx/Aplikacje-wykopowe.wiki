@@ -71,11 +71,6 @@ Wpis na mirko: https://wykop.pl/wpis/74639339/konwerter-linkow-youtube
 ---   
    
 
-### MirkoAnonim
-  
-https://mirko.pro/mirko-anonim
 
-   
----   
 
 
