@@ -84,7 +84,7 @@ https://github.com/wykopx/Aplikacje-wykopowe/wiki/Boty-na-Wykopie#krwawy-bot
 ---
    
 
-## Wykop Aktywny
+## 🔹Wykop Aktywny
 
 |  Nazwa 	|       |
 |---	|---	|
