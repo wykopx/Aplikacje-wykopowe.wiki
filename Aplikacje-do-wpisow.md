@@ -1,6 +1,6 @@
 
 
-# 💑Mirek Szuka Żony
+## 💑Mirek Szuka Żony
 
 ![image](https://github.com/wykopx/Aplikacje-wykopowe/assets/123825950/c8dfd0f7-747a-44cc-aeed-6860949fa2a4)
 
@@ -27,7 +27,7 @@
 
 
 
-# 📚Bookmeter
+## 📚Bookmeter
 
 Aplikacja, która automatyzuje dodawanie wpisów o Twoich przeczytanych i ocenionych książkach.   
        
@@ -54,7 +54,7 @@ Przykładowy wpis dodawany przez tę aplikację:
 
    
 
-# Barylka Krwi
+## Barylka Krwi
 
 Aplikacja pozwalająca na dodawanie wpisów z informacjami o oddanej krwii.
 
@@ -77,7 +77,7 @@ Aplikacja pozwalająca na dodawanie wpisów z informacjami o oddanej krwii.
 
 
 
-# Wykop Aktywny
+## Wykop Aktywny
 
 |  Nazwa 	|       |
 |---	|---	|
@@ -96,7 +96,7 @@ Aplikacja pozwalająca na dodawanie wpisów z informacjami o oddanej krwii.
 
 
 
-## 🚲Rowerowy rownik
+### 🚲Rowerowy rownik
 
 |  Nazwa 	|       |
 |---	|---	|
@@ -112,7 +112,7 @@ Aplikacja pozwalająca na dodawanie wpisów z informacjami o oddanej krwii.
 | Lista uczestników   | https://www.rowerowyrownik.pl/kwadraty.php |
 
 
-## 🚲Stacjonarny rownik
+### 🚲Stacjonarny rownik
 
 |  Nazwa 	|       |
 |---	|---	|
@@ -129,7 +129,7 @@ Aplikacja pozwalająca na dodawanie wpisów z informacjami o oddanej krwii.
 
 
 
-## 🏃‍♂️Sztafeta
+### 🏃‍♂️Sztafeta
 
 |  Nazwa 	|       |
 |---	|---	|
@@ -146,7 +146,7 @@ Aplikacja pozwalająca na dodawanie wpisów z informacjami o oddanej krwii.
 
 
 
-## 🌙Ksiezycowy spacer
+### 🌙Ksiezycowy spacer
 
 |  Nazwa 	|       |
 |---	|---	|
@@ -162,7 +162,7 @@ Aplikacja pozwalająca na dodawanie wpisów z informacjami o oddanej krwii.
 
 
 
-## 🏊‍♂️Plywaj z Wykopem 
+### 🏊‍♂️Plywaj z Wykopem 
 
 |  Nazwa 	|       |
 |---	|---	|
