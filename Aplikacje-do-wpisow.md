@@ -1,4 +1,4 @@
-# Aplikacje do tworzenia automatycznych wpisów
+# Tworzenie automatycznych wpisów
 
 ## Bookmeter
 
