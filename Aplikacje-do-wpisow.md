@@ -1,3 +1,23 @@
+## 🐱‍👤Mirko Anonim
+  
+![image](https://github.com/wykopx/Aplikacje-wykopowe/assets/123825950/6fe022cb-8caf-44f9-b5dc-b470e399292c)
+   
+
+|  Nazwa 	|       |
+|---	|---	|
+| Aplikacja  | https://mirko.pro/mirko-anonim  |
+| |  |
+| Tag  |  #[mirkoanonim](https://wykop.pl/tag/mirkoanonim)      |
+| |  |
+| Autor   |  @[digitallord](https://wykop.pl/ludzie/digitallord)   |
+| |  |
+| Wpis na Mikroblogu  |  https://wykop.pl/wpis/70781145/mirko-anonim  |
+| |  |
+
+
+   
+---   
+
 
 
 ## 💑Mirek szuka zony
