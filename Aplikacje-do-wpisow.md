@@ -110,7 +110,7 @@ Przykładowy wpis dodawany przez tę aplikację:
 
 
 
-## Stacjonarny Rownik
+## 🚲Stacjonarny Rownik
 
 |  Nazwa 	|       |
 |---	|---	|
