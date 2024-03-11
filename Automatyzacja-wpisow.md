@@ -45,7 +45,22 @@ Przykładowy wpis dodawany przez tę aplikację:
 
 
 
-  
+  ## Sztafetastats
+
+
+
+|  Nazwa 	|       |
+|---	|---	|
+| Autor   |  @[jagodowy_krol](https://wykop.pl/ludzie/jagodowy_krol)   |
+| |  |
+| Aplikacja  | https://sztafetastats.pl/  |
+| |  |
+| Wpis na Mikroblogu  |      |
+| |  |
+| Tag  |  #[sztafeta](https://wykop.pl/tag/sztafeta)      |
+| |  |
+| Statystyki |  https://sztafetastats.pl/ |
+
 
 
 
