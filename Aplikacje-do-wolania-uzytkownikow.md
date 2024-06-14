@@ -14,6 +14,12 @@ https://github.com/wykopx/WykopX/wiki/MirkoLos-i-MirkoWolacz#porownanie-aplikacj
 Typ: **Rozszerzenie do przeglądarki**   
 https://github.com/wykopx/WykopX/wiki/MirkoLos-i-MirkoWolacz   
    
+ZALETY:
+- największe możliwości konfiguracji
+- możliwość wygenerowania listy plusujących/komentujących/plusujących nie tylko wpis ale też wszystkie komentarze
+- możliwość filtrowania listy użytkowników (np. tylko bordo, tylko różowe)
+
+
 ![image](https://github.com/wykopx/Aplikacje-Wykopowe/assets/123825950/e26e2205-0475-4b08-900e-3f277b606064)
      
       
@@ -25,6 +31,15 @@ https://github.com/wykopx/WykopX/wiki/MirkoLos-i-MirkoWolacz
    
 Typ: **Aplikacja webowa**   
 https://mirkowolacz.x25.pl/   
+      
+ZALETY   
+- prosty interfejs 
+- szybko dostepny z poziomu strony internetowej
+   
+WADY   
+- brak możliwości wygenerowania listy plusujących komentarz
+- brak możliwości wygenerowania listy komentujących
+   
    
 Autor: [xXdeepfriedXx](https://wykop.pl/ludzie/xXdeepfriedXx)   
        
@@ -67,6 +82,18 @@ https://github.com/klocus/wolacz-browser-extension/releases
 Typ: **Aplikacja webowa**   
 https://mirko.pro/mirko-wolacz  
    
+
+ZALETY   
+- możliwość wygenerowania listy plusujących komentarz
+   
+WADY   
+- konieczne jest zalogowanie się kontem Wykopu i udostępnienie dostępu do swojego konta
+- brak możliwości wygenerowania listy komentujących
+- nie da się skorzystać z aplikacji, jeśli nie masz konta na Wykopie
+
+   
+   
+
 ![image](https://github.com/wykopx/Aplikacje-Wykopowe/assets/123825950/0ca856da-3567-4444-806f-a4654267735e)  
    
    
