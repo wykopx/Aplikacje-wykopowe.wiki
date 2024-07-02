@@ -79,14 +79,24 @@ Wpis na mirko: https://wykop.pl/wpis/74639339/konwerter-linkow-youtube
 
 Oficjalna aplikacja Wykopu
 
-ZALETY:
+
+Autor: [@wykop](https://wykop.pl/ludzie/wykop)   
+
+
+Tagi na mirko:   
+https://wykop.pl/tag/wykopchangelog
+   
+   
+**ZALETY:**
 - brak reklam
 
-WADY
+**WADY:**
 - toporny, nieintuicyjny i brzydki interfejs
 - sporo funkcji nie działa
 - słaby UX
 - brak reakcji na prośby użytkowników dotyczące nowych funkcji lub naprawienia błędów 
+- prawie zawsze brak informacji o zmianach w nowych wersjach w aplikacji
+
       
 Archiwalne wersje APK:   
    
@@ -98,24 +108,25 @@ https://github.com/wykopx/Aplikacje-wykopowe/tree/main/wykop-apk
 ### Wypiek
    
 
-Nieoficjalna aplikacja stworzona przez kilku użytkowników.   
+Nieoficjalna aplikacja stworzona przez kilku użytkowników wykopu   
 
 Autor: [@bakehaus](https://wykop.pl/ludzie/bakehaus)   
 
-Tagi na mirko: 
- 
+Tagi na mirko:   
 https://wykop.pl/tag/wypiek
 https://wykop.pl/tag/wypiekmobilny
 
       
-ZALETY:
+**ZALETY:**
 - bardzo przyjemny, wygodny interfejs
 - dużo dodatkowych możliwości
-- często szybka reakcja na zgłoszenia użytkowników
+- funkcje nieistniejące w oficjalnej aplikacji
+- szybka reakcja na zgłoszenia użytkowników
    
    
-WADY
+**WADY:**
 - reklamy
+- wersja bez reklam kosztuje 9,99 PLN / miesiąc
 - brak otwartego kodu źródłowego
 (potencjalnie istnieje niebezpieczeństwo przejęcia dostępu do twojego konta po zalogowaniu w aplikacji)
 - brak kilku podstawowych funkcji (np. dodawanie znalezisk)
