@@ -71,6 +71,62 @@ Wpis na mirko: https://wykop.pl/wpis/74639339/konwerter-linkow-youtube
 ---   
    
 
+# Aplikacje mobilne 
+- Android 
+- iOS
+
+### Wykop (oficjalna)
+
+Oficjalna aplikacja Wykopu
+
+ZALETY:
+- brak reklam
+
+WADY
+- toporny, nieintuicyjny i brzydki interfejs
+- sporo funkcji nie działa
+- słaby UX
+- brak reakcji na prośby użytkowników dotyczące nowych funkcji lub naprawienia błędów 
+      
+Archiwalne wersje APK:   
+   
+https://github.com/wykopx/Aplikacje-wykopowe/tree/main/wykop-apk
+
+---   
+   
+
+### Wypiek
+   
+
+Nieoficjalna aplikacja stworzona przez kilku użytkowników.   
+
+Autor: [@bakehaus](https://wykop.pl/ludzie/bakehaus)   
+
+Tagi na mirko: 
+ 
+https://wykop.pl/tag/wypiek
+https://wykop.pl/tag/wypiekmobilny
+
+      
+ZALETY:
+- bardzo przyjemny, wygodny interfejs
+- dużo dodatkowych możliwości
+- często szybka reakcja na zgłoszenia użytkowników
+   
+   
+WADY
+- reklamy
+- brak otwartego kodu źródłowego
+(potencjalnie istnieje niebezpieczeństwo przejęcia dostępu do twojego konta po zalogowaniu w aplikacji)
+- brak kilku podstawowych funkcji (np. dodawanie znalezisk)
+
+
+Archiwalne wersje APK:   
+   
+https://github.com/wykopx/Aplikacje-wykopowe/tree/main/wypiek-apk
+
+
+---   
 
 
 
