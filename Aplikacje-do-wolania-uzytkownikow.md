@@ -42,12 +42,15 @@ https://mirkowolacz.x25.pl/
       
 **ZALETY:**   
 ✅ prosty interfejs    
-✅ szybko dostepny z poziomu strony internetowej   
-   
+✅ szybko dostępna z poziomu strony internetowej   
+✅ dzielenie listyna grupy po 20/50/150 użytkowników
+✅ możliwość wygenerowania listy uzytkowników poprzez wklejenie loginów ze schowka
+      
+
 **WADY:**   
 ❌ brak możliwości wygenerowania listy plusujących komentarz   
 ❌ brak możliwości wygenerowania listy komentujących   
-     
+❌ generowanie ze schowka działa dla maks. ~200-250 wklejonych loginów
    
 Autor: [xXdeepfriedXx](https://wykop.pl/ludzie/xXdeepfriedXx)   
        
