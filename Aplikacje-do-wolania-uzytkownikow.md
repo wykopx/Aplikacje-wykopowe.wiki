@@ -12,15 +12,17 @@ https://github.com/wykopx/WykopX/wiki/MirkoLos-i-MirkoWolacz#porownanie-aplikacj
    
    
 Typ: **Rozszerzenie do przeglądarki**   
+   
+**Dostęp do aplikacji:**   
 https://github.com/wykopx/WykopX/wiki/MirkoLos-i-MirkoWolacz   
    
-ZALETY:
-- największe możliwości konfiguracji
-- **jedyna aplikacja, która generuje listę komentujących**
-- jedyna aplikacja, która generuje listę nie tylko plusujących wpis, ale też **plusujących wszystkie komentarze pod wpisem**
-- możliwość filtrowania listy użytkowników (np. tylko bordo, tylko różowe)
-- możliwość wykluczenia osób, które masz na czarnej liście
-- filtrowanie osób, które obserwujesz
+**ZALETY:**
+✅ największe możliwości konfiguracji
+✅ **jedyna aplikacja, która generuje listę komentujących**
+✅ jedyna aplikacja, która generuje listę nie tylko plusujących wpis, ale też **plusujących wszystkie komentarze pod wpisem**
+✅ możliwość filtrowania listy użytkowników (np. tylko bordo, tylko różowe)
+✅ możliwość wykluczenia osób, które masz na czarnej liście
+✅ filtrowanie osób, które obserwujesz
 
 
 ![image](https://github.com/wykopx/Aplikacje-Wykopowe/assets/123825950/e26e2205-0475-4b08-900e-3f277b606064)
@@ -33,15 +35,17 @@ ZALETY:
 # Mirkowołacz x25
    
 Typ: **Aplikacja webowa**   
+   
+**Dostęp do aplikacji:**   
 https://mirkowolacz.x25.pl/   
       
-ZALETY   
-- prosty interfejs 
-- szybko dostepny z poziomu strony internetowej
+**ZALETY:**   
+✅ prosty interfejs 
+✅ szybko dostepny z poziomu strony internetowej
    
-WADY   
-- brak możliwości wygenerowania listy plusujących komentarz
-- brak możliwości wygenerowania listy komentujących
+**WADY:**   
+❌ brak możliwości wygenerowania listy plusujących komentarz
+❌ brak możliwości wygenerowania listy komentujących
    
    
 Autor: [xXdeepfriedXx](https://wykop.pl/ludzie/xXdeepfriedXx)   
@@ -61,13 +65,15 @@ https://go.wykopx.pl/70550111
 # O, Wołacz!  
    
 Typ: **Rozszerzenie do przeglądarki**   
+   
+**Dostęp do aplikacji:**      
 https://github.com/klocus/wolacz-browser-extension/releases   
-
+    
 Autor: [klocus](https://wykop.pl/ludzie/klocus)   
-     
-Wpis autora na mirko:     
+         
+Wpis autora na mirko:       
 https://go.wykopx.pl/.8g34V   
-     
+        
 GitHub:    
 https://github.com/klocus/wolacz-browser-extension/releases   
        
@@ -83,16 +89,18 @@ https://github.com/klocus/wolacz-browser-extension/releases
 # Mirko Wołacz   
    
 Typ: **Aplikacja webowa**   
+   
+**Dostęp do aplikacji:**   
 https://mirko.pro/mirko-wolacz  
+    
    
-
-ZALETY   
-- możliwość wygenerowania listy plusujących komentarz
+**ZALETY:**   
+✅ możliwość wygenerowania listy plusujących komentarz
    
-WADY   
-- konieczne jest zalogowanie się kontem Wykopu i udostępnienie dostępu do swojego konta
-- brak możliwości wygenerowania listy komentujących
-- nie da się skorzystać z aplikacji, jeśli nie masz konta na Wykopie
+**WADY:**  
+❌ konieczne jest zalogowanie się kontem Wykopu i udostępnienie dostępu do swojego konta
+❌ brak możliwości wygenerowania listy komentujących
+❌ nie da się skorzystać z aplikacji, jeśli nie masz konta na Wykopie
 
    
    
