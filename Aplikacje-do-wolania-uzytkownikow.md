@@ -19,6 +19,8 @@ ZALETY:
 - **jedyna aplikacja, która generuje listę komentujących**
 - jedyna aplikacja, która generuje listę nie tylko plusujących wpis, ale też **plusujących wszystkie komentarze pod wpisem**
 - możliwość filtrowania listy użytkowników (np. tylko bordo, tylko różowe)
+- możliwość wykluczenia osób, które masz na czarnej liście
+- filtrowanie osób, które obserwujesz
 
 
 ![image](https://github.com/wykopx/Aplikacje-Wykopowe/assets/123825950/e26e2205-0475-4b08-900e-3f277b606064)
