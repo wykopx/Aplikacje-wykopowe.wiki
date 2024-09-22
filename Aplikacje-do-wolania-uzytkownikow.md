@@ -20,10 +20,10 @@ https://github.com/wykopx/WykopX/wiki/MirkoLos-i-MirkoWolacz
 
 ✅ największe możliwości konfiguracji   
 ✅ **jedyna aplikacja, która generuje listę komentujących**   
-✅ jedyna aplikacja, która generuje listę nie tylko plusujących wpis, ale też **plusujących wszystkie komentarze pod wpisem**   
-✅ możliwość filtrowania listy użytkowników (np. tylko bordo, tylko różowe)   
-✅ możliwość wykluczenia osób, które masz na czarnej liście   
-✅ filtrowanie osób, które obserwujesz   
+✅ jedyna aplikacja, która generuje listę nie tylko plusujących wpis, ale też **plusujących wszystkie komentarze pod wpisem**     
+✅ możliwość filtrowania listy użytkowników (np. tylko bordo, tylko różowe)     
+✅ możliwość wykluczenia osób, które masz na czarnej liście     
+✅ filtrowanie osób, które obserwujesz     
 
 
 ![image](https://github.com/wykopx/Aplikacje-Wykopowe/assets/123825950/e26e2205-0475-4b08-900e-3f277b606064)
@@ -42,21 +42,21 @@ https://mirkowolacz.x25.pl/
       
 **ZALETY:**   
 ✅ prosty interfejs    
-✅ szybko dostępna z poziomu strony internetowej   
-✅ dzielenie listyna grupy po 20/50/150 użytkowników
-✅ możliwość wygenerowania listy uzytkowników poprzez wklejenie loginów ze schowka
+✅ szybko dostępna z poziomu strony internetowej     
+✅ dzielenie listyna grupy po 20/50/150 użytkowników     
+✅ możliwość wygenerowania listy uzytkowników poprzez wklejenie loginów ze schowka    
+        
+    
+**WADY:**     
+❌ brak możliwości wygenerowania listy plusujących komentarz     
+❌ brak możliwości wygenerowania listy komentujących      
+❌ generowanie ze schowka działa dla maks. ~200-250 wklejonych loginów     
       
-
-**WADY:**   
-❌ brak możliwości wygenerowania listy plusujących komentarz   
-❌ brak możliwości wygenerowania listy komentujących   
-❌ generowanie ze schowka działa dla maks. ~200-250 wklejonych loginów
-   
-Autor: [xXdeepfriedXx](https://wykop.pl/ludzie/xXdeepfriedXx)   
-       
-Wpis autora na mirko:  
-https://go.wykopx.pl/70550111   
-   
+Autor: [xXdeepfriedXx](https://wykop.pl/ludzie/xXdeepfriedXx)     
+          
+Wpis autora na mirko:    
+https://go.wykopx.pl/70550111     
+     
    
 ![image](https://github.com/wykopx/Aplikacje-Wykopowe/assets/123825950/48b42d95-0dd3-4fd8-99f1-a19d96cd7844)
    
