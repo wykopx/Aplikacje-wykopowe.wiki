@@ -17,12 +17,12 @@ Typ: **Rozszerzenie do przeglądarki**
 https://github.com/wykopx/WykopX/wiki/MirkoLos-i-MirkoWolacz   
    
 **ZALETY:**
-✅ największe możliwości konfiguracji
-✅ **jedyna aplikacja, która generuje listę komentujących**
-✅ jedyna aplikacja, która generuje listę nie tylko plusujących wpis, ale też **plusujących wszystkie komentarze pod wpisem**
-✅ możliwość filtrowania listy użytkowników (np. tylko bordo, tylko różowe)
-✅ możliwość wykluczenia osób, które masz na czarnej liście
-✅ filtrowanie osób, które obserwujesz
+✅ największe możliwości konfiguracji   
+✅ **jedyna aplikacja, która generuje listę komentujących**   
+✅ jedyna aplikacja, która generuje listę nie tylko plusujących wpis, ale też **plusujących wszystkie komentarze pod wpisem**   
+✅ możliwość filtrowania listy użytkowników (np. tylko bordo, tylko różowe)   
+✅ możliwość wykluczenia osób, które masz na czarnej liście   
+✅ filtrowanie osób, które obserwujesz   
 
 
 ![image](https://github.com/wykopx/Aplikacje-Wykopowe/assets/123825950/e26e2205-0475-4b08-900e-3f277b606064)
@@ -40,13 +40,13 @@ Typ: **Aplikacja webowa**
 https://mirkowolacz.x25.pl/   
       
 **ZALETY:**   
-✅ prosty interfejs 
-✅ szybko dostepny z poziomu strony internetowej
+✅ prosty interfejs    
+✅ szybko dostepny z poziomu strony internetowej   
    
 **WADY:**   
-❌ brak możliwości wygenerowania listy plusujących komentarz
-❌ brak możliwości wygenerowania listy komentujących
-   
+❌ brak możliwości wygenerowania listy plusujących komentarz   
+❌ brak możliwości wygenerowania listy komentujących   
+     
    
 Autor: [xXdeepfriedXx](https://wykop.pl/ludzie/xXdeepfriedXx)   
        
@@ -95,12 +95,12 @@ https://mirko.pro/mirko-wolacz
     
    
 **ZALETY:**   
-✅ możliwość wygenerowania listy plusujących komentarz
+✅ możliwość wygenerowania listy plusujących komentarz    
    
 **WADY:**  
-❌ konieczne jest zalogowanie się kontem Wykopu i udostępnienie dostępu do swojego konta
-❌ brak możliwości wygenerowania listy komentujących
-❌ nie da się skorzystać z aplikacji, jeśli nie masz konta na Wykopie
+❌ konieczne jest zalogowanie się kontem Wykopu i udostępnienie dostępu do swojego konta   
+❌ brak możliwości wygenerowania listy komentujących     
+❌ nie da się skorzystać z aplikacji, jeśli nie masz konta na Wykopie   
 
    
    
