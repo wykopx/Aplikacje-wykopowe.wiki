@@ -16,7 +16,8 @@ Typ: **Rozszerzenie do przeglądarki**
 **Dostęp do aplikacji:**   
 https://github.com/wykopx/WykopX/wiki/MirkoLos-i-MirkoWolacz   
    
-**ZALETY:**
+**ZALETY:**   
+
 ✅ największe możliwości konfiguracji   
 ✅ **jedyna aplikacja, która generuje listę komentujących**   
 ✅ jedyna aplikacja, która generuje listę nie tylko plusujących wpis, ale też **plusujących wszystkie komentarze pod wpisem**   
