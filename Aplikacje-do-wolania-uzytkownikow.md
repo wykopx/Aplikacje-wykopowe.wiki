@@ -16,7 +16,8 @@ https://github.com/wykopx/WykopX/wiki/MirkoLos-i-MirkoWolacz
    
 ZALETY:
 - największe możliwości konfiguracji
-- możliwość wygenerowania listy plusujących/komentujących/plusujących nie tylko wpis ale też wszystkie komentarze
+- **jedyna aplikacja, która generuje listę komentujących**
+- jedyna aplikacja, która generuje listę nie tylko plusujących wpis, ale też **plusujących wszystkie komentarze pod wpisem**
 - możliwość filtrowania listy użytkowników (np. tylko bordo, tylko różowe)
 
 
