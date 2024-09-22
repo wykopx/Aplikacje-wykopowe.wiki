@@ -8,7 +8,7 @@ https://github.com/wykopx/WykopX/wiki/MirkoLos-i-MirkoWolacz#porownanie-aplikacj
 ---
    
 
-# Mirkowołacz Wykop X
+# Mikrowołacz Wykop X
    
    
 Typ: **Rozszerzenie do przeglądarki**   
