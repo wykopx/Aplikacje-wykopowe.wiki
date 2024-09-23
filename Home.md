@@ -1,5 +1,6 @@
-Aplikacje, które działają na wykopie
-
+Aplikacje, które działają na wykopie (2024)
+   
+   
 ### Aplikacje do czatowania
 https://github.com/wykopx/Aplikacje-wykopowe/wiki/Aplikacje-do-czatowania
    
