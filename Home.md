@@ -1,6 +1,7 @@
 Aplikacje, które działają na wykopie (2024)
    
-   
+   ---
+
 ### Aplikacje do czatowania
 https://github.com/wykopx/Aplikacje-wykopowe/wiki/Aplikacje-do-czatowania
    
@@ -13,15 +14,23 @@ https://github.com/wykopx/Aplikacje-wykopowe/wiki/Aplikacje-do-losowania-%23rozd
 
 - jeśli chcesz wylosować jedną lub kilka osób spośród plusujących i/lub komentujących wpis lub wykopujących znalezisko
   
+---
 
 ### Aplikacje do wołania użytkowników
 https://github.com/wykopx/Aplikacje-wykopowe/wiki/Aplikacje-do-wolania-uzytkownikow
 
 - gdy chcesz zawołać użytkowników plusujący lub komentujący dowolny wpis lub komentarz
 - aplikacje przygotowują "listę wołania", którą nlezy wkleić aby wysłać powiadomienia do użytkowników
+---
 
-### Aplikacje do wpisów
+### Aplikacje do tworzenia / automatyzowania wpisów
 https://github.com/wykopx/Aplikacje-wykopowe/wiki/Aplikacje-do-wpisow
+
+- pozwalają na dodawanie wpisów w inny sposób 
+- umożliwiają automatyzację dodawania wpisów np. z innych aplikacji (przeczytane książki, przebiegnięte kilometry, oddane litry krwi itp.)
+
+   
+---
 
 ### Boty na Wykopie
 https://github.com/wykopx/Aplikacje-wykopowe/wiki/Boty-na-Wykopie
