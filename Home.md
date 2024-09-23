@@ -9,6 +9,9 @@ https://github.com/wykopx/Aplikacje-wykopowe/wiki/Aplikacje-do-czatowania
 - zmieniające sposób pisania PM (wiadomości prywatnych)
 - udostępniające osobne, niepubliczne pokoje (niezwiązane bezpośrednio z wykopem)
    
+---
+
+
 ### Aplikacje do losowania #rozdajo
 https://github.com/wykopx/Aplikacje-wykopowe/wiki/Aplikacje-do-losowania-%23rozdajo
 
