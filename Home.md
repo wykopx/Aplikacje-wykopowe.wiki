@@ -2,6 +2,17 @@ Aplikacje, które działają na wykopie (2024)
    
    ---
 
+### Aplikacje różne
+https://github.com/wykopx/Aplikacje-wykopowe/wiki/Aplikacje
+
+- rozszerzenia do przeglądarek
+- skrypty 
+- aplikacje internetowe
+- aplikacje mobilne
+
+   ---
+
+
 ### Aplikacje do czatowania
 https://github.com/wykopx/Aplikacje-wykopowe/wiki/Aplikacje-do-czatowania
    
