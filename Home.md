@@ -1,7 +1,28 @@
-Aplikacje, które działają na wykopie (2024)
+# Aplikacje, które działają na wykopie
    
    ---
 
+### Aplikacje mobilne (Android, iOS)
+
+https://github.com/wykopx/Aplikacje-wykopowe/wiki/Aplikacje#aplikacje-mobilne
+   
+Nazwa | Platforma | Zalety | Nadal rozwijana
+-- | -- | -- | --
+Wykop (oficjalna) | Android, iOS | ❌ brak | ⚫ Sporadyczne aktualizacje
+--
+WykopX | Android | bardzo dużo funkcji, czytelny interfejs | ✅ Regularnie dodawane nowe funkcje
+OtwartyWykopMobilny v3 | Android | prostota  | ✅ Nowa aplikacja
+Mirkoład | Android | pokazywanie kursów giełdowych | ✅ Nowa aplikacja
+Wypiek | Android, iOS  |  czytelny interfejs | ❌ Nierozwijana od 2024
+
+
+   
+   
+
+
+---
+   
+   
 ### Aplikacje różne
 https://github.com/wykopx/Aplikacje-wykopowe/wiki/Aplikacje
 
