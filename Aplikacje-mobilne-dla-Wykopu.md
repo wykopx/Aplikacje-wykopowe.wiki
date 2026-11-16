@@ -71,7 +71,7 @@ https://github.com/wykopx/Aplikacje-wykopowe/tree/main/wykop-apk
 Aplikację możesz zainstalować z Google Play:   
 - https://play.google.com/store/apps/details?id=dev.codehappens.mirkolad&pli=1
       
-<img src="https://github.com/user-attachments/assets/e309b572-8c6f-4f77-8ced-c0c7ae140366" />
+<img height="500" src="https://github.com/user-attachments/assets/e309b572-8c6f-4f77-8ced-c0c7ae140366" />
    
       
 ---
