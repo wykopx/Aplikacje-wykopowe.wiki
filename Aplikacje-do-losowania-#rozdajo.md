@@ -36,6 +36,6 @@ https://mirko.pro/mirko-loteria
  
 # MirkoLos (nie działa)
 
-https://mirkolos.pw/
+MirkoLos był dostępny na stronie `https://mirkolos.pw`
 
 ![image](https://github.com/wykopx/Aplikacje-Wykopowe/assets/123825950/6f90085e-a9d2-4ad2-ac63-f00357c68c6a)
