@@ -14,7 +14,7 @@ Wypiek | Android, iOS  |  czytelny interfejs | ❌ Nierozwijana od 2024
 
    
    
-
+---
 
 ### Wykop (oficjalna)
 
@@ -29,10 +29,11 @@ https://wykop.pl/tag/wykopchangelog
    
    
 **ZALETY:**
-- brak reklam
+- nie stwierdzono
 
 **WADY:**
 - toporny, nieintuicyjny i brzydki interfejs
+- mnóstwo błędów
 - sporo funkcji nie działa
 - słaby UX
 - brak reakcji na prośby użytkowników dotyczące nowych funkcji lub naprawienia błędów 
@@ -42,12 +43,57 @@ https://wykop.pl/tag/wykopchangelog
 Archiwalne wersje APK:   
    
 https://github.com/wykopx/Aplikacje-wykopowe/tree/main/wykop-apk
-
+   
+   
 ---   
    
 
-### Wypiek
+### WykopX na Androida
+
+Aplikację możesz zainstalować z repozytorium GitHuba:   
+- https://wykopx.pl/android    
+- https://github.com/wykopx/WykopX-Android/releases/   
+  
    
+<img src="https://github.com/user-attachments/assets/2d1303eb-fb1a-42e1-8eff-549b8f92580a" />
+<img src="https://github.com/user-attachments/assets/df517f85-e7ce-4fb2-afb7-bb8bd1e07dbb" />
+<img src="https://github.com/user-attachments/assets/a1461710-f775-4475-b98b-f9a9f894e0da" />
+
+
+---
+
+### Mirkoład na Androida
+- wkrótce więcej informacji 
+
+Aplikację możesz zainstalować z Google Play:   
+- https://play.google.com/store/apps/details?id=dev.codehappens.mirkolad&pli=1
+      
+<img src="https://github.com/user-attachments/assets/e309b572-8c6f-4f77-8ced-c0c7ae140366" />
+   
+      
+---
+
+### Otwarty Wykop Mobilny v.3 
+   
+Aplikację możesz zainstalować z repozytorium GitHuba:   
+- https://github.com/zar9roc/wykop-android/releases
+      
+    
+<img src="https://github.com/user-attachments/assets/a3291d38-a6bb-45f7-ad58-f982cdbb5b7e" />
+   
+   
+
+
+
+
+---
+
+
+
+### Wypiek (nierozwijana)
+   
+**UWAGA. Aplikacja została opuszczona przez autorów w połowie 2024 roku.**
+
 
 Nieoficjalna aplikacja stworzona przez kilku użytkowników wykopu   
 
@@ -73,9 +119,12 @@ https://wykop.pl/tag/wypiekmobilny
 - brak kilku podstawowych funkcji (np. dodawanie znalezisk)
 
 
-Archiwalne wersje APK:   
+- Aplikację możesz zainstalować z Google Play:     
+https://play.google.com/store/apps/details?id=io.bakehaus.wypiek
    
-https://github.com/wykopx/Aplikacje-wykopowe/tree/main/wypiek-apk
-
-
+Archiwalne wersje APK:        
+- https://github.com/wykopx/Aplikacje-wykopowe/tree/main/wypiek-apk
+   
+<img src="https://github.com/user-attachments/assets/38f7810c-a1d3-47a4-8075-f1ee5ddc1fd0" />
+   
 ---   
