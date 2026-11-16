@@ -52,7 +52,7 @@ https://greasyfork.org/en/scripts?filter_locale=0&q=wykop&sort=updated
 
 ---
    
-### Losowy wpis lub znalezisko
+### Losowy wpis lub znalezisko (nie działa) 
 
 Otwórz losowy wpis lub losowe znalezisko   
 https://losujwpis.ct8.pl/   
@@ -62,7 +62,7 @@ Wpis na mirko: https://wykop.pl/wpis/74660781/maszyna-losujaca-wpisy-i-znalezisk
       
 ---  
       
-### Konwerter linków YouTube      
+### Konwerter linków YouTube  (nie działa)    
 https://ytnawykop.ct8.pl/  
       
 Autor: [@wigr](https://wykop.pl/ludzie/wigr)   
