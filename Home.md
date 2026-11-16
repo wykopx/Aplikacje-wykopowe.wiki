@@ -1,7 +1,7 @@
 # Aplikacje, które działają na wykopie
    
 
-### Aplikacje mobilne (Android, iOS)
+### Aplikacje mobilne (Android/iOS)
 
 https://github.com/wykopx/Aplikacje-wykopowe/wiki/Aplikacje#aplikacje-mobilne
    
