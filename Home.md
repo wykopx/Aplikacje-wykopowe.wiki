@@ -1,6 +1,5 @@
 # Aplikacje, które działają na wykopie
    
-   ---
 
 ### Aplikacje mobilne (Android, iOS)
 
