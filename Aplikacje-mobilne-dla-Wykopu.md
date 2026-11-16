@@ -55,9 +55,9 @@ Aplikację możesz zainstalować z repozytorium GitHuba:
 - https://github.com/wykopx/WykopX-Android/releases/   
   
    
-<img src="https://github.com/user-attachments/assets/2d1303eb-fb1a-42e1-8eff-549b8f92580a" />
-<img src="https://github.com/user-attachments/assets/df517f85-e7ce-4fb2-afb7-bb8bd1e07dbb" />
-<img src="https://github.com/user-attachments/assets/a1461710-f775-4475-b98b-f9a9f894e0da" />
+<img height="500" src="https://github.com/user-attachments/assets/2d1303eb-fb1a-42e1-8eff-549b8f92580a" />
+<img height="500" src="https://github.com/user-attachments/assets/df517f85-e7ce-4fb2-afb7-bb8bd1e07dbb" />
+<img height="500" src="https://github.com/user-attachments/assets/a1461710-f775-4475-b98b-f9a9f894e0da" />
 
 
 ---
@@ -79,7 +79,7 @@ Aplikację możesz zainstalować z repozytorium GitHuba:
 - https://github.com/zar9roc/wykop-android/releases
       
     
-<img src="https://github.com/user-attachments/assets/a3291d38-a6bb-45f7-ad58-f982cdbb5b7e" />
+<img height="500" src="https://github.com/user-attachments/assets/a3291d38-a6bb-45f7-ad58-f982cdbb5b7e" />
    
    
 
@@ -125,6 +125,6 @@ https://play.google.com/store/apps/details?id=io.bakehaus.wypiek
 Archiwalne wersje APK:        
 - https://github.com/wykopx/Aplikacje-wykopowe/tree/main/wypiek-apk
    
-<img src="https://github.com/user-attachments/assets/38f7810c-a1d3-47a4-8075-f1ee5ddc1fd0" />
+<img height="500" src="https://github.com/user-attachments/assets/38f7810c-a1d3-47a4-8075-f1ee5ddc1fd0" />
    
 ---   
