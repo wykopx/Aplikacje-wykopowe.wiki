@@ -3,7 +3,9 @@
 
 ### Aplikacje mobilne (Android, iOS)
 
-   
+Więcej informacji:   
+https://github.com/wykopx/Aplikacje-wykopowe/wiki/Aplikacje-mobilne-(Android,-iOS)      
+
 Nazwa | Platforma | Zalety | Nadal rozwijana
 -- | -- | -- | --
 Wykop (oficjalna) | Android, iOS | ❌ brak | ⚫ Sporadyczne aktualizacje
