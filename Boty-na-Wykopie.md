@@ -138,6 +138,9 @@ Tag bota:
 [#januszowybot](https://wykop.xpl/tag/januszowybot)   
 https://wykopx.pl/tag/januszowybot
    
+[#januszowybot](https://wykop.xpl/tag/uplywajacyczas)   
+https://wykopx.pl/tag/uplywajacyczas
+
      
 ![image](https://github.com/wykopx/Aplikacje-wykopowe/assets/123825950/3d158b56-da2d-4880-b35f-7eef439a1c5d)
    
