@@ -6,7 +6,7 @@ Nazwa | Platforma | Zalety | Nadal rozwijana
 -- | -- | -- | --
 Wykop (oficjalna) | Android, iOS | ❌ brak | ⚫ Sporadyczne aktualizacje
 --
-[WykopX na Androida](https://wykopx.pl/android) | Android | bardzo dużo funkcji, czytelny interfejs | ✅ Regularnie dodawane nowe funkcje
+WykopX na Androida      https://wykopx.pl/android  | Android | bardzo dużo funkcji, czytelny interfejs | ✅ Regularnie dodawane nowe funkcje
 OtwartyWykopMobilny v3 | Android | prostota  | ✅ Nowa aplikacja
 Mirkoład | Android | pokazywanie kursów giełdowych | ✅ Nowa aplikacja
 Wypiek | Android, iOS  |  czytelny interfejs | ❌ Nierozwijana od 2024
@@ -17,7 +17,7 @@ Wypiek | Android, iOS  |  czytelny interfejs | ❌ Nierozwijana od 2024
 ---
 
 
-### WykopX na Androida
+## WykopX na Androida
 
 Aplikację możesz zainstalować z repozytorium GitHuba:   
 - https://wykopx.pl/android    
@@ -30,7 +30,7 @@ Aplikację możesz zainstalować z repozytorium GitHuba:
 
 
 
-### Wykop (oficjalna)
+## Wykop (oficjalna)
 
 Oficjalna aplikacja Wykopu
 
@@ -65,7 +65,7 @@ https://github.com/wykopx/Aplikacje-wykopowe/tree/main/wykop-apk
 
 ---
 
-### Mirkoład na Androida
+## Mirkoład na Androida
 - wkrótce więcej informacji 
 
 Aplikację możesz zainstalować z Google Play:   
@@ -76,7 +76,7 @@ Aplikację możesz zainstalować z Google Play:
       
 ---
 
-### Otwarty Wykop Mobilny v.3 
+## Otwarty Wykop Mobilny v.3 
    
 Aplikację możesz zainstalować z repozytorium GitHuba:   
 - https://github.com/zar9roc/wykop-android/releases
@@ -93,7 +93,7 @@ Aplikację możesz zainstalować z repozytorium GitHuba:
 
 
 
-### Wypiek (nierozwijana)
+## Wypiek (nierozwijana)
    
 **UWAGA. Aplikacja została opuszczona przez autorów w połowie 2024 roku.**
 
