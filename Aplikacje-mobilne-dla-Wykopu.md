@@ -1,6 +1,5 @@
-# Aplikacje mobilne 
-- Android 
-- iOS
+# Aplikacje mobilne na Androida / iOS
+
 
 
 Nazwa | Platforma | Zalety | Nadal rozwijana
