@@ -3,7 +3,7 @@ Na Wykopie istnieje kilka botów, które działają mniej lub bardziej automatyc
    
 # Boty wykorzystujące AI
 
-## 🤖Auto TL;DR   
+## 🤖Auto TL;DR (wyłączony)   
 Profil: [@autotldr](https://wykop.pl/ludzie/autotldr)   
    
 Bot, który pod każdym znaleziskiem linkującym do artykułu dodaje komentarz zawierający jego streszczenie.   
