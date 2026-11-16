@@ -3,7 +3,6 @@
 
 ### Aplikacje mobilne (Android/iOS)
 
-https://github.com/wykopx/Aplikacje-wykopowe/wiki/Aplikacje#aplikacje-mobilne
    
 Nazwa | Platforma | Zalety | Nadal rozwijana
 -- | -- | -- | --
