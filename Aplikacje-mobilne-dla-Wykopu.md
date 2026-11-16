@@ -16,6 +16,20 @@ Wypiek | Android, iOS  |  czytelny interfejs | ❌ Nierozwijana od 2024
    
 ---
 
+
+### WykopX na Androida
+
+Aplikację możesz zainstalować z repozytorium GitHuba:   
+- https://wykopx.pl/android    
+- https://github.com/wykopx/WykopX-Android/releases/   
+  
+   
+<img height="500" src="https://github.com/user-attachments/assets/2d1303eb-fb1a-42e1-8eff-549b8f92580a" />
+<img height="500" src="https://github.com/user-attachments/assets/df517f85-e7ce-4fb2-afb7-bb8bd1e07dbb" />
+<img height="500" src="https://github.com/user-attachments/assets/a1461710-f775-4475-b98b-f9a9f894e0da" />
+
+
+
 ### Wykop (oficjalna)
 
 Oficjalna aplikacja Wykopu
@@ -47,17 +61,6 @@ https://github.com/wykopx/Aplikacje-wykopowe/tree/main/wykop-apk
    
 ---   
    
-
-### WykopX na Androida
-
-Aplikację możesz zainstalować z repozytorium GitHuba:   
-- https://wykopx.pl/android    
-- https://github.com/wykopx/WykopX-Android/releases/   
-  
-   
-<img height="500" src="https://github.com/user-attachments/assets/2d1303eb-fb1a-42e1-8eff-549b8f92580a" />
-<img height="500" src="https://github.com/user-attachments/assets/df517f85-e7ce-4fb2-afb7-bb8bd1e07dbb" />
-<img height="500" src="https://github.com/user-attachments/assets/a1461710-f775-4475-b98b-f9a9f894e0da" />
 
 
 ---
