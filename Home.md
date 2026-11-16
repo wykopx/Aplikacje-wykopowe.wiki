@@ -9,7 +9,7 @@ Nazwa | Platforma | Zalety | Nadal rozwijana
 -- | -- | -- | --
 Wykop (oficjalna) | Android, iOS | ❌ brak | ⚫ Sporadyczne aktualizacje
 --
-WykopX | Android | bardzo dużo funkcji, czytelny interfejs | ✅ Regularnie dodawane nowe funkcje
+[WykopX na Androida](https://wykopx.pl/android) | Android | bardzo dużo funkcji, czytelny interfejs | ✅ Regularnie dodawane nowe funkcje
 OtwartyWykopMobilny v3 | Android | prostota  | ✅ Nowa aplikacja
 Mirkoład | Android | pokazywanie kursów giełdowych | ✅ Nowa aplikacja
 Wypiek | Android, iOS  |  czytelny interfejs | ❌ Nierozwijana od 2024
