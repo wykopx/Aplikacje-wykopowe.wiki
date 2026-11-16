@@ -1,7 +1,7 @@
 # Aplikacje, które działają na wykopie
    
 
-### Aplikacje mobilne (Android/iOS)
+### Aplikacje mobilne (Android, iOS)
 
    
 Nazwa | Platforma | Zalety | Nadal rozwijana
