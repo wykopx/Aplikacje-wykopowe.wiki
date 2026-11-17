@@ -120,7 +120,8 @@ https://wykop.pl/tag/wypiekmobilny
 - brak otwartego kodu źródłowego
 (potencjalnie istnieje niebezpieczeństwo przejęcia dostępu do twojego konta po zalogowaniu w aplikacji)
 - brak kilku podstawowych funkcji (np. dodawanie znalezisk)
-
+- nie działa odtwarzanie dodanych filmików z YouTube i Streamable
+- wyświetlane jest tylko pierwsze zdjęcie dodane do wpisu/komentarza wprowadzone w połowie 2026 roku. Wypiek nie wyświetla 3 pozostałych zdjęć
 
 - Aplikację możesz zainstalować z Google Play:     
 https://play.google.com/store/apps/details?id=io.bakehaus.wypiek
