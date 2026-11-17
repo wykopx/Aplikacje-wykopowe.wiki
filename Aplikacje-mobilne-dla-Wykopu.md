@@ -115,6 +115,8 @@ https://wykop.pl/tag/wypiekmobilny
    
    
 **WADY:**
+- aplikacja jest juz nierozwijana
+- ostatnia aktualizacja w czerwcu 2024
 - reklamy
 - wersja bez reklam kosztuje 9,99 PLN / miesiąc
 - brak otwartego kodu źródłowego
@@ -123,8 +125,12 @@ https://wykop.pl/tag/wypiekmobilny
 - nie działa odtwarzanie dodanych filmików z YouTube i Streamable
 - wyświetlane jest tylko pierwsze zdjęcie dodane do wpisu/komentarza wprowadzone w połowie 2026 roku. Wypiek nie wyświetla 3 pozostałych zdjęć
 
+
 - Aplikację możesz zainstalować z Google Play:     
-https://play.google.com/store/apps/details?id=io.bakehaus.wypiek
+https://play.google.com/store/apps/details?id=io.bakehaus.wypiek   
+   
+- Aplikację możesz zainstalować z Apple Store:   
+https://apps.apple.com/pl/app/wypiek/id6447472050
    
 Archiwalne wersje APK:        
 - https://github.com/wykopx/Aplikacje-wykopowe/tree/main/wypiek-apk
