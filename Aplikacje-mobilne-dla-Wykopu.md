@@ -132,7 +132,7 @@ https://play.google.com/store/apps/details?id=io.bakehaus.wypiek
 - Aplikację możesz zainstalować z Apple Store:   
 https://apps.apple.com/pl/app/wypiek/id6447472050
    
-Archiwalne wersje APK:        
+### Archiwalne wersje APK:        
 - https://github.com/wykopx/Aplikacje-wykopowe/tree/main/wypiek-apk
    
 <img height="500" src="https://github.com/user-attachments/assets/38f7810c-a1d3-47a4-8075-f1ee5ddc1fd0" />
