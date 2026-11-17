@@ -111,7 +111,7 @@ https://wykop.pl/tag/wypiekmobilny
 - bardzo przyjemny, wygodny interfejs
 - dużo dodatkowych możliwości
 - funkcje nieistniejące w oficjalnej aplikacji
-- szybka reakcja na zgłoszenia użytkowników
+- ~~szybka reakcja na zgłoszenia użytkowników~~
    
    
 **WADY:**
